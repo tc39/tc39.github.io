@@ -32,7 +32,7 @@
     "stylelint-config-recess-order": "7.10.2",
     "stylelint-config-standard-scss": "18.0.0",
     "stylelint-order": "9.0.0",
-    "ultracite": "8.3.1"
+    "ultracite": "8.3.2"
   },
   "engines": {
     "node": ">=24"
