@@ -27,7 +27,7 @@
     "@primer/octicons": "19.44.0",
     "oxfmt": "0.83.0",
     "oxlint": "1.98.0",
-    "sass-embedded": "2.1.0",
+    "sass-embedded": "2.2.0",
     "stylelint": "18.2.0",
     "stylelint-config-recess-order": "7.10.2",
     "stylelint-config-standard-scss": "18.0.0",
