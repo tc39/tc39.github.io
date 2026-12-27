@@ -3,6 +3,9 @@ const configureEleventy = (eleventyConfig) => {
   eleventyConfig.addPassthroughCopy("favicon*");
   eleventyConfig.addPassthroughCopy({
     "node_modules/@primer/octicons/LICENSE": "assets/licenses/octicons.txt",
+    "node_modules/simple-icons/LICENSE.md": "assets/licenses/simple-icons.txt",
+    "node_modules/simple-icons/DISCLAIMER.md":
+      "assets/licenses/simple-icons-disclaimer.txt",
   });
   return {
     dir: { input: "./", layouts: "./_layouts", output: "./_site" },

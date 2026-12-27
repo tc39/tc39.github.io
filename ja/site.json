@@ -36,6 +36,7 @@
     "archives": "アーカイブ",
     "process": "プロセス",
     "coc": "行動規範",
+    "matrix-trademark": "Matrix のロゴは <a href=\"https://matrix.org/\">The Matrix.org Foundation</a> の商標です。ロゴの使用は、同財団による推奨や提携を意味するものではありません。",
     "feedback": "フィードバックを募集しています。",
     "feedback-prompt": "ご意見等は<a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">このサイトのリポジトリ</a>に<a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">issueを開いて</a>ください。"
   },

@@ -37,6 +37,7 @@
     "archives": "Архивы",
     "process": "Процесс",
     "coc": "Нормы поведения",
+    "matrix-trademark": "Логотип Matrix — товарный знак <a href=\"https://matrix.org/\">The Matrix.org Foundation</a>. Его использование не означает одобрения со стороны фонда или связи с ним.",
     "feedback": "Мы будем благодарны обратной связи.",
     "feedback-prompt": "Пожалуйста, <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">откройте issue</a> в <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">репозитории нашего сайта</a>."
   },
