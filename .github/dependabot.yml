@@ -26,3 +26,4 @@ updates:
           - stylelint-config-recess-order
           - stylelint-config-standard-scss
           - stylelint-order
+          - stylelint-scss
