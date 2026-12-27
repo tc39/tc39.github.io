@@ -37,6 +37,7 @@
     "archives": "Archiv",
     "process": "Prozess",
     "coc": "Code of Conduct",
+    "matrix-trademark": "Das Matrix-Logo ist eine Marke der <a href=\"https://matrix.org/\">The Matrix.org Foundation</a>. Seine Verwendung bedeutet weder eine Unterstützung durch die Stiftung noch eine Verbindung zu ihr.",
     "feedback": "Wir sind auf der Suche nach Feedback.",
     "feedback-prompt": "Bitte öffnen Sie <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">ein Issue </a> in <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">unserem Website-Repository</a>."
   },

@@ -47,6 +47,7 @@
     "archives": "历史存档",
     "process": "我们的流程",
     "coc": "Code of Conduct",
+    "matrix-trademark": "Matrix 标志是 <a href=\"https://matrix.org/\">The Matrix.org Foundation</a> 的商标。使用该标志并不代表基金会的认可或与基金会存在关联。",
     "feedback": "我们正在寻找反馈",
     "feedback-prompt": "请通过本链接 <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">提交您的问题</a>。"
   },
