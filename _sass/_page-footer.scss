@@ -48,17 +48,9 @@
     padding: 8px 0;
   }
 
-  .connect p {
-    margin: 0;
-  }
-
-  .icon {
-    display: flex;
-    flex: 0 0 24px;
-
-    path {
-      fill: variables.$color-dim-gray;
-    }
+  .connect svg {
+    flex-shrink: 0;
+    fill: variables.$color-dim-gray;
   }
 
   .grid-end {
