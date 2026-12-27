@@ -48,21 +48,9 @@
     padding: 8px 0;
   }
 
-  // Mastodon's brand guidelines specify 36px of clear space around the mark.
-  .connect {
-    @media (width < variables.$bp-tablet) {
-      padding-inline-start: 16px;
-    }
-
-    a {
-      gap: 36px;
-      min-height: 60px;
-    }
-
-    svg {
-      flex-shrink: 0;
-      fill: variables.$color-text;
-    }
+  .connect svg {
+    flex-shrink: 0;
+    fill: variables.$color-text;
   }
 
   .grid-end {
