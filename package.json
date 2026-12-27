@@ -25,6 +25,7 @@
     "@11ty/eleventy": "3.2.0",
     "@11ty/eleventy-fetch": "6.0.1",
     "@primer/octicons": "19.44.0",
+    "normalize.css": "8.0.1",
     "oxfmt": "0.84.0",
     "oxlint": "1.99.0",
     "sass-embedded": "2.3.0",
