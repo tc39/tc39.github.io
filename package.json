@@ -36,6 +36,6 @@
     "ultracite": "8.4.1"
   },
   "engines": {
-    "node": ">=24"
+    "node": ">= 26"
   }
 }
