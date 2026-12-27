@@ -1,5 +1,5 @@
 import octicons from "@primer/octicons";
-import { siBluesky, siMastodon, siMatrix } from "simple-icons";
+import { siBluesky, siDiscourse, siMastodon, siMatrix } from "simple-icons";
 
 const simpleIcon = ({ path }) => `<path d="${path}"/>`;
 
@@ -12,8 +12,7 @@ export default [
   {
     name: "Discourse",
     href: "https://es.discourse.group",
-    // The Discourse brand kit only provides full-colour marks.
-    icon: octicons["comment-discussion"].heights[24].path,
+    icon: simpleIcon(siDiscourse),
   },
   {
     name: "GitHub",
