@@ -102,13 +102,12 @@
     </a>
   </li>
   <li class="menu-item menu-item-language">
-    {% assign current_language_id = lang | default: site.default_lang %} {% for
-    language in languages %} {% if language.id == lang or language.id ==
-    site.lang %} {% assign current_language_id = language.id %} {% assign
-    current_language_title = language.title %} {% endif %} {% endfor %}
+    {% assign current_language = languages | find_exp: "item", "item.id == lang
+    or item.id == site.lang" %} {% assign current_language_id =
+    current_language.id | default: lang | default: site.default_lang %}
     <details class="menu-dropdown" name="navigation">
       <summary class="menu-link menu-toggle">
-        {{ current_language_title }}
+        {{ current_language.title }}
       </summary>
       <ul class="submenu" id="language-menu">
         {% for language in languages %}
