@@ -34,6 +34,11 @@ for (const menu of document.querySelectorAll(".menu-dropdown")) {
         summary.focus();
       }
     });
+    menu.addEventListener("toggle", () => {
+      if (menu.open) {
+        menu.scrollIntoView({ block: "nearest" });
+      }
+    });
     document.addEventListener("keyup", (event) => {
       if (event.key === "Tab" && menu.open && !menu.contains(event.target)) {
         menu.open = false;
