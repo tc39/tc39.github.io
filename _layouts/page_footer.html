@@ -29,19 +29,29 @@
       <div>
         <h3 id="standards-label">{{ site["footer"]["standards"] }}</h3>
         <ul role="list" aria-labelledby="standards-label">
-          <li><a href="https://tc39.es/ecma262">ECMA-262, ECMAScript</a></li>
-          <li><a href="https://tc39.es/ecma402">ECMA-402, Intl API</a></li>
+          <li>
+            <a href="https://tc39.es/ecma262">
+              {{ site["navigation"]["specs"]["ecma-262"] }}
+            </a>
+          </li>
+          <li>
+            <a href="https://tc39.es/ecma402">
+              {{ site["navigation"]["specs"]["ecma-402"] }}
+            </a>
+          </li>
           <li>
             <a
               href="https://www.ecma-international.org/publications-and-standards/standards/ecma-404/"
-              >ECMA-404, JSON</a
             >
+              {{ site["navigation"]["specs"]["ecma-404"] }}
+            </a>
           </li>
           <li>
             <a
               href="https://www.ecma-international.org/publications-and-standards/standards/ecma-414/"
-              >ECMA-414, ECMAScript Specification Suite</a
             >
+              {{ site["navigation"]["specs"]["ecma-414"] }}
+            </a>
           </li>
         </ul>
       </div>
@@ -51,38 +61,44 @@
           <li>
             <a
               href="https://github.com/tc39/proposals/blob/main/stage-0-proposals.md#stage-0-proposals"
-              >Stage 0</a
             >
+              {{ site.footer.stage | replace: "{number}", "0" }}
+            </a>
           </li>
           <li>
             <a
               href="https://github.com/tc39/proposals/blob/main/stage-1-proposals.md#stage-1-proposals"
-              >Stage 1</a
             >
+              {{ site.footer.stage | replace: "{number}", "1" }}
+            </a>
           </li>
           <li>
             <a
               href="https://github.com/tc39/proposals/blob/main/README.md#stage-2"
-              >Stage 2</a
             >
+              {{ site.footer.stage | replace: "{number}", "2" }}
+            </a>
           </li>
           <li>
             <a
               href="https://github.com/tc39/proposals/blob/main/README.md#stage-27"
-              >Stage 2.7</a
             >
+              {{ site.footer.stage | replace: "{number}", "2.7" }}
+            </a>
           </li>
           <li>
             <a
               href="https://github.com/tc39/proposals/blob/main/README.md#stage-3"
-              >Stage 3</a
             >
+              {{ site.footer.stage | replace: "{number}", "3" }}
+            </a>
           </li>
           <li>
             <a
               href="https://github.com/tc39/proposals/blob/main/finished-proposals.md#finished-proposals"
-              >Stage 4</a
             >
+              {{ site.footer.stage | replace: "{number}", "4" }}
+            </a>
           </li>
         </ul>
       </div>

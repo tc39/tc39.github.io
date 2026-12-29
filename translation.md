@@ -14,7 +14,10 @@ Open a pull request and ask a reviewer to check your translation.
 
 Copy the [English directory](en/) and name the copy after the [BCP 47 language tag](https://www.unicode.org/reports/tr35/tr35.html#Canonical_Unicode_Locale_Identifiers). Use a language code without a region where possible. Rename `en.11tydata.js` to match the directory and set `lang` to the language tag.
 
-Translate the text in the JSON files. In `intro.json`, place `{ecma}` where the linked Ecma International logo belongs in the membership sentence.
+Translate the text in the JSON files. Keep these placeholders in the translated text.
+
+- In `intro.json`, place `{ecma}` where the linked Ecma International logo belongs in the membership sentence.
+- In `site.json`, place `{number}` where the stage number belongs in `footer.stage`.
 
 Add the tag you used for `lang` and the language's display name to the [language list](_data/languages.js). For example, the German entry is `language("de", "Deutsch")`.
 

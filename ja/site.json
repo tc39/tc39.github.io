@@ -11,9 +11,9 @@
       "title": "仕様",
       "proposals": "議論中のプロポーザル",
       "ecma-262": "ECMA-262, ECMAScript",
-      "ecma-402": "ECMA-402, Intl API",
+      "ecma-402": "ECMA-402, 国際化API",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, ECMAScript Specification Suite"
+      "ecma-414": "ECMA-414, ECMAScript仕様集"
     },
     "contribute": {
       "title": "コントリビュート",
@@ -30,6 +30,7 @@
     "connect": "繋がる",
     "standards": "標準",
     "proposals": "プロポーザル一覧",
+    "stage": "ステージ{number}",
     "archives": "アーカイブ",
     "process": "プロセス",
     "coc": "行動規範",

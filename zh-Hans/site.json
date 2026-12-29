@@ -30,11 +30,12 @@
     "connect": "联系我们",
     "standards": "标准文件",
     "proposals": "语言提案",
+    "stage": "第 {number} 阶段",
     "archives": "历史存档",
     "process": "我们的流程",
-    "coc": "Code of Conduct",
+    "coc": "行为准则",
     "matrix-trademark": "Matrix 标志是 <a href=\"https://matrix.org/\">The Matrix.org Foundation</a> 的商标。使用该标志并不代表基金会的认可或与基金会存在关联。",
     "feedback": "我们正在寻找反馈",
-    "feedback-prompt": "请通过本链接 <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">提交您的问题</a>。"
+    "feedback-prompt": "请在<a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">本站的 GitHub 仓库</a>中<a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">创建议题</a>。"
   }
 }

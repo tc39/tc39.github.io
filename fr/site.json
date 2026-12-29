@@ -8,12 +8,12 @@
       "notes": "Comptes rendus"
     },
     "specs": {
-      "title": "Specs",
+      "title": "Spécifications",
       "proposals": "Propositions actives",
       "ecma-262": "ECMA-262, ECMAScript",
-      "ecma-402": "ECMA-402, Intl API",
+      "ecma-402": "ECMA-402, API Intl",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, ECMAScript Specification Suite"
+      "ecma-414": "ECMA-414, Ensemble des spécifications ECMAScript"
     },
     "contribute": {
       "title": "Contribuer",
@@ -28,8 +28,9 @@
   "footer": {
     "label": "Informations sur le site",
     "connect": "Connecter",
-    "standards": "Standards",
+    "standards": "Normes",
     "proposals": "Propositions",
+    "stage": "Étape {number}",
     "archives": "Archives",
     "process": "Procédure",
     "coc": "Code de Conduite",
