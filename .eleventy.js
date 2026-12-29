@@ -1,6 +1,7 @@
 const configureEleventy = (eleventyConfig) => {
   eleventyConfig.addPassthroughCopy("assets");
   eleventyConfig.addPassthroughCopy("favicon*");
+  eleventyConfig.addPassthroughCopy("tc39-notes/*_*.html");
   eleventyConfig.addPassthroughCopy({
     "node_modules/@primer/octicons/LICENSE": "assets/licenses/octicons.txt",
     "node_modules/normalize.css/normalize.css": "assets/css/normalize.css",
