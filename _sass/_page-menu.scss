@@ -1,33 +1,33 @@
 @use "variables";
 
 .page-menu {
-  width: 100%;
+  inline-size: 100%;
   anchor-name: --navigation;
   font-size: 1rem;
   line-height: 1.4;
-  border-top: 1px solid variables.$color-spacer;
-  border-bottom: 1px solid variables.$color-spacer;
+  border-block: 1px solid variables.$color-spacer;
 
   .menu {
     display: flex;
     flex-wrap: wrap;
     gap: 4px 8px;
     align-items: flex-start;
-    padding: 8px 0;
+    padding-block: 8px;
+    padding-inline: 0;
     margin: 0;
     list-style: none;
   }
 
   .menu-item {
-    min-width: 0;
-    max-width: 100%;
+    min-inline-size: 0;
+    max-inline-size: 100%;
   }
 
   .menu-link {
     display: flex;
     gap: 10px;
     align-items: center;
-    min-height: 44px;
+    min-block-size: 44px;
     padding: 10px 12px;
     font-weight: variables.$font-weight-semi-bold;
     color: variables.$color-nav;
@@ -68,7 +68,7 @@
       flex: 0 0 6px;
       width: 6px;
       height: 6px;
-      margin-top: -3px;
+      margin-block-start: -3px;
       content: "";
       border-right: 1.5px solid currentcolor;
       border-bottom: 1.5px solid currentcolor;
@@ -77,18 +77,18 @@
   }
 
   .menu-dropdown[open] > .menu-toggle {
-    margin-bottom: 8px;
+    margin-block-end: 8px;
     color: variables.$color-interaction-text;
     background: variables.$color-interaction-bg;
 
     &::after {
-      margin-top: 3px;
+      margin-block-start: 3px;
       transform: rotate(225deg);
     }
   }
 
   .submenu {
-    max-height: min(70vh, 32rem);
+    max-block-size: min(70vh, 32rem);
     padding: 6px;
     margin: 0;
     overflow: auto;
@@ -137,7 +137,7 @@
       background: variables.$color-interaction-bg;
 
       &::after {
-        margin-top: 3px;
+        margin-block-start: 3px;
         transform: rotate(225deg);
       }
     }

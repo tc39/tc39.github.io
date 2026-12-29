@@ -1,13 +1,13 @@
 @use "variables";
 
 .page-footer {
-  padding-bottom: 32px;
+  padding-block-end: 32px;
   font-size: 0.875rem;
   color: variables.$color-dim-gray;
 
   .grid-container {
-    padding: 32px 0;
-    border-top: 1px solid variables.$color-spacer;
+    padding-block: 32px;
+    border-block-start: 1px solid variables.$color-spacer;
   }
 
   .footer-links {
@@ -24,7 +24,7 @@
   }
 
   h3 {
-    margin: 0 0 12px;
+    margin-block: 0 12px;
     font-size: 1rem;
     font-weight: variables.$font-weight-semi-bold;
     color: variables.$color-text;
@@ -44,9 +44,9 @@
     display: inline-flex;
     gap: 10px;
     align-items: center;
-    min-width: 44px;
-    min-height: 44px;
-    padding: 8px 0;
+    min-inline-size: 44px;
+    min-block-size: 44px;
+    padding-block: 8px;
   }
 
   .connect svg {
@@ -55,13 +55,13 @@
   }
 
   .grid-end {
-    margin-top: 16px;
+    margin-block-start: 16px;
   }
 
   .pipe-nav {
     display: flex;
     flex-wrap: wrap;
     gap: 0 20px;
-    margin-bottom: 8px;
+    margin-block-end: 8px;
   }
 }

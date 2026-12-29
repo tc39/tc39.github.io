@@ -24,10 +24,10 @@ body {
 }
 
 .container {
-  width: 100%;
-  max-width: 1200px;
-  padding: 0 math.div(variables.$grid-gutter, 2);
-  margin: 0 auto;
+  inline-size: 100%;
+  max-inline-size: 1200px;
+  padding-inline: math.div(variables.$grid-gutter, 2);
+  margin-inline: auto;
 }
 
 :where(h1, h2, h3, h4, h5, h6) {
@@ -36,7 +36,7 @@ body {
 }
 
 .page-title {
-  min-width: 0;
+  min-inline-size: 0;
   margin: 0;
   font-size: 1.75rem;
   font-weight: variables.$font-weight-semi-bold;
@@ -44,7 +44,7 @@ body {
 
 @media (min-width: variables.$bp-tablet) {
   .container {
-    padding: 0 40px;
+    padding-inline: 40px;
   }
 
   .page-title {

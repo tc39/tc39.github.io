@@ -3,12 +3,12 @@
   flex-direction: column;
   gap: 20px;
   align-items: flex-start;
-  padding: 24px 0;
+  padding-block: 24px;
 
   @media (width >= 37.5em) {
     flex-direction: row;
     gap: 28px;
     align-items: center;
-    padding: 32px 0;
+    padding-block: 32px;
   }
 }
