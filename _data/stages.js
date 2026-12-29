@@ -2,20 +2,32 @@ import { isDeepStrictEqual } from "node:util";
 
 import eleventyFetch from "@11ty/eleventy-fetch";
 
+const proposalCredits = ({ authors, champions }) => {
+  if (authors?.length && isDeepStrictEqual(authors, champions)) {
+    return [{ label: "authors-and-champions", names: authors }];
+  }
+
+  return [
+    { label: authors?.length === 1 ? "author" : "authors", names: authors },
+    {
+      label: champions?.length === 1 ? "champion" : "champions",
+      names: champions,
+    },
+  ].filter(({ names }) => names?.length);
+};
+
 const stages = async () => {
   const json = await eleventyFetch("https://tc39.es/dataset/proposals.json", {
     duration: "1h",
     type: "json",
   });
 
-  const stage3 = json.filter((v) => v.stage === 3);
-
-  return stage3.map((v) => {
-    v.authorsAndChampions = isDeepStrictEqual(v.authors, v.champions)
-      ? v.authors
-      : false;
-    return v;
-  });
+  return json
+    .filter(({ stage }) => stage === 3)
+    .map((proposal) => ({
+      ...proposal,
+      credits: proposalCredits(proposal),
+    }));
 };
 
 export default stages;
