@@ -1,7 +1,7 @@
 {
   "proposal-regexp-legacy-features": {
-    "title": "Legacy RegExp features in JavaScript",
-    "description": "JavaScriptの古い(非推奨の)正規表現機能の仕様ドラフトです。例えば、<code>RegExp.$1</code>や<code>RegExp.prototype.compile</code>メソッドのようなコンストラクタのスタティックプロパティなどです。"
+    "title": "JavaScriptの従来の正規表現機能",
+    "description": "JavaScriptの正規表現に関する非推奨機能の仕様案です。<code>RegExp.$1</code>などの静的プロパティと、<code>RegExp.prototype.compile</code>メソッドが対象です。"
   },
   "proposal-hashbang": {
     "title": "Hashbang Grammar",
