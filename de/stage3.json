@@ -16,36 +16,48 @@
     "description": "Ein Vorschlag zum Hinzufügen einer Methode <code>.at()</code> zu allen grundlegenden indizierbaren Klassen (<code>Array</code>, <code>String</code>, <code>TypedArray</code>)."
   },
   "proposal-import-assertions": {
-    "title": "Import Assertions",
+    "title": "Zusicherungen beim Modulimport",
     "description": "Ein Vorschlag für die Syntax zum Import von ES-Modulen mit Assertions."
   },
   "proposal-json-modules": {
-    "title": "JSON Modules",
-    "description": null
+    "title": "JSON-Module",
+    "description": "JSON-Dateien lassen sich als Module importieren."
   },
   "proposal-private-fields-in-in": {
-    "title": "Ergonomic Brand Checks",
-    "description": null
+    "title": "Private Felder mit <code>in</code> prüfen",
+    "description": "Mit <code>#feld in objekt</code> lässt sich prüfen, ob ein Objekt das private Feld <code>#feld</code> besitzt. Fehlt das Feld, ergibt der Ausdruck <code>false</code>."
   },
   "proposal-class-static-block": {
-    "title": "Class Static Block",
-    "description": null
+    "title": "Statische Initialisierungsblöcke in Klassen",
+    "description": "Ein <code>static</code>-Block führt beim Definieren einer Klasse Anweisungen aus, etwa um mehrere statische Felder gemeinsam zu initialisieren."
   },
   "proposal-error-cause": {
-    "title": "Error Cause",
-    "description": null
+    "title": "Fehlerursache",
+    "description": "Beim Erzeugen eines neuen Fehlers lässt sich der ursprüngliche Fehler über die Option <code>cause</code> angeben."
   },
   "proposal-temporal": {
     "title": "Temporal",
-    "description": null
+    "description": "Das globale Objekt <code>Temporal</code> bietet Klassen und Funktionen für die Arbeit mit Datumsangaben, Uhrzeiten und Zeitzonen."
   },
   "proposal-accessible-object-hasownproperty": {
-    "title": "Accessible Object.prototype.hasOwnProperty()",
-    "description": "Proposal for an Object.hasOwn() method to make Object.prototype.hasOwnProperty() more accessible."
+    "title": "Eigene Eigenschaften prüfen",
+    "description": "Mit <code>Object.hasOwn()</code> lässt sich einfacher als mit <code>Object.prototype.hasOwnProperty()</code> prüfen, ob eine Eigenschaft dem Objekt selbst gehört."
   },
   "proposal-resizablearraybuffer": {
-    "title": "In-Place Resizable and Growable ArrayBuffers",
-    "description": null
+    "title": "Größe von Binärpuffern ändern",
+    "description": "Ein <code>ArrayBuffer</code> kann wachsen und schrumpfen, ein <code>SharedArrayBuffer</code> nur wachsen. Die maximale Größe lässt sich beim Erzeugen des Puffers festlegen."
+  },
+  "proposal-array-find-from-last": {
+    "title": "<code>Array.prototype.findLast</code> und <code>Array.prototype.findLastIndex</code>",
+    "description": "Beide Methoden durchsuchen ein Array vom Ende her. <code>findLast()</code> liefert das erste passende Element, <code>findLastIndex()</code> dessen Index."
+  },
+  "proposal-shadowrealm": {
+    "title": "Getrennte Ausführungsumgebungen mit <code>ShadowRealm</code>",
+    "description": "Jede <code>ShadowRealm</code>-Instanz hat ein eigenes globales Objekt und eigene Versionen der eingebauten Standardobjekte."
+  },
+  "proposal-array-grouping": {
+    "title": "Array-Elemente gruppieren",
+    "description": "<code>Object.groupBy()</code> und <code>Map.groupBy()</code> gruppieren die Elemente eines Arrays nach dem Schlüssel, den eine Funktion für jedes Element zurückgibt."
   },
   "proposal-source-phase-imports": {
     "title": "Import von Modulquellen",

@@ -16,47 +16,47 @@
     "description": "Предложение по добавлению метода <code>.at()</code> во все основные перечисляемые классы (<code>Array</code>, <code>String</code>, <code>TypedArray</code>)."
   },
   "proposal-import-assertions": {
-    "title": "Import assertions",
+    "title": "Утверждения при импорте",
     "description": "Предложение по добавлению синтаксиса для импорта модулей ES с дополнительными параметрами."
   },
   "proposal-json-modules": {
-    "title": "JSON Modules",
+    "title": "JSON-модули",
     "description": "Предложение по импорту JSON-файлов как модулей."
   },
   "proposal-private-fields-in-in": {
-    "title": "Ergonomic Brand Checks",
-    "description": null
+    "title": "Проверка наличия приватного поля",
+    "description": "Выражение <code>#field in obj</code> проверяет, есть ли у объекта приватное поле, и возвращает <code>false</code>, если поля нет."
   },
   "proposal-class-static-block": {
-    "title": "Class Static Block",
-    "description": null
+    "title": "Статические блоки инициализации класса",
+    "description": "Код в блоке <code>static</code> выполняется при определении класса и может инициализировать сразу несколько статических полей."
   },
   "proposal-error-cause": {
-    "title": "Error Cause",
-    "description": null
+    "title": "Причина ошибки",
+    "description": "При создании новой ошибки можно передать исходное исключение в параметре <code>cause</code>, чтобы сохранить информацию о причине сбоя."
   },
   "proposal-temporal": {
     "title": "Temporal",
-    "description": null
+    "description": "Глобальный объект <code>Temporal</code> объединяет типы и функции для работы с датами, временем и часовыми поясами."
   },
   "proposal-accessible-object-hasownproperty": {
-    "title": "Accessible Object.prototype.hasOwnProperty()",
+    "title": "Упрощённый аналог <code>Object.prototype.hasOwnProperty()</code>",
     "description": "Предложение по добавлению метода Object.hasOwn(), который делает Object.prototype.hasOwnProperty() более доступным."
   },
   "proposal-resizablearraybuffer": {
-    "title": "In-Place Resizable and Growable ArrayBuffers",
-    "description": null
+    "title": "Буферы с изменяемым размером",
+    "description": "Если задать максимальный размер, <code>ArrayBuffer</code> можно увеличивать и уменьшать без замены буфера. Размер <code>SharedArrayBuffer</code> можно только увеличивать."
   },
   "proposal-array-find-from-last": {
-    "title": "Array.prototype.findLast and Array.prototype.findLastIndex",
+    "title": "Методы <code>Array.prototype.findLast</code> и <code>Array.prototype.findLastIndex</code>",
     "description": "Методы по поиску соответствия с конца массива для элементов и их индексов."
   },
   "proposal-shadowrealm": {
-    "title": "ShadowRealm API",
+    "title": "Интерфейс <code>ShadowRealm</code>",
     "description": "ShadowRealms — это отдельное глобальное окружение со своим глобальным объектом, интристиками и встроенными объектами (стандартные объекты, которые не привязаны к глобальным переменным, таким как изначальное значение Object.prototype)."
   },
   "proposal-array-grouping": {
-    "title": "Array Grouping",
+    "title": "Группировка элементов массива",
     "description": "Предложение о том, как сделать группировку массивов проще."
   },
   "proposal-source-phase-imports": {
