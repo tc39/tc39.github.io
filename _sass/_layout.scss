@@ -34,7 +34,7 @@ body {
   min-width: 0;
   margin: 0;
   font-size: 1.75rem;
-  font-weight: 600;
+  font-weight: variables.$font-weight-semi-bold;
   line-height: 1.25;
   text-wrap: balance;
 }
