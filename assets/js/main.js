@@ -1,15 +1,16 @@
-const supportsAnchoredPopovers =
+const useAnchoredPopovers =
   "popover" in HTMLElement.prototype &&
   CSS.supports("inset-inline-start", "anchor(start)") &&
   CSS.supports("width", "anchor-size(--navigation inline)") &&
   CSS.supports("max-block-size", "stretch") &&
-  CSS.supports("position-try-fallbacks", "flip-block");
+  CSS.supports("position-try-fallbacks", "flip-block") &&
+  !document.querySelector(".menu-dropdown[open], .menu-dropdown:focus-within");
 
 for (const menu of document.querySelectorAll(".menu-dropdown")) {
   const summary = menu.querySelector("summary");
   const panel = menu.querySelector(".submenu");
 
-  if (supportsAnchoredPopovers) {
+  if (useAnchoredPopovers) {
     const button = document.createElement("button");
     button.type = "button";
     button.className = summary.className;
