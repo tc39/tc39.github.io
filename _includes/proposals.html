@@ -14,34 +14,25 @@
       </summary>
       <p>{{ proposals["how-to-read"]["description"] }}</p>
 
-      <strong> {{ proposals["how-to-read"]["tags"]["title"] }} </strong>
+      {% assign with_tests = stages | find_exp: "item", "item.tests.size > 0" %}
+      {% assign with_spec = stages | find: "has-specification", true %} {% if
+      with_tests or with_spec %}
       <ul class="featurelist__legend__tags">
-        <li>
-          <span>{{ proposals["how-to-read"]["tags"]["last-presented"] }}:</span>
-          <div class="featurelist__item__presented featurelist__item__tag">
-            <a title='{{ proposals["last-presented-alt"] }}'
-              >{{ proposals["how-to-read"]["tags"]["last-presented-fake-date"]
-              }}</a
-            >
-          </div>
+        {% if with_tests %}
+        <li class="featurelist__item__tests">
+          <span class="featurelist__item__tag">{{ proposals["tests"] }}</span>
+          {{ proposals["tests-alt"] }}
         </li>
-        <li>
-          <span>{{ proposals["how-to-read"]["tags"]["tests"] }}:</span>
-          <div class="featurelist__item__tests featurelist__item__tag">
-            <a title='{{ proposals["tests-alt"] }}'>
-              {{ proposals["tests"] }}
-            </a>
-          </div>
+        {% endif %} {% if with_spec %}
+        <li class="featurelist__item__spec">
+          <span class="featurelist__item__tag"
+            >{{ proposals["specification"] }}</span
+          >
+          {{ proposals["specification-alt"] }}
         </li>
-        <li>
-          <span>{{ proposals["how-to-read"]["tags"]["spec"] }}:</span>
-          <div class="featurelist__item__spec featurelist__item__tag">
-            <a title='{{ proposals["specification-alt"] }}'>
-              {{ proposals["specification"] }}
-            </a>
-          </div>
-        </li>
+        {% endif %}
       </ul>
+      {% endif %}
     </details>
   </div>
 </article>
@@ -59,15 +50,23 @@
       </h4>
       {% if proposal.tests.size > 0 or proposal['has-specification'] %}
       <ul class="featurelist__item__tags">
-        {% if proposal.tests | size %} {% for url in proposal.tests %}
-        <li class="featurelist__item__tests featurelist__item__tag">
-          <a href="{{ url }}" title='{{ proposals["test-alt"] }}'>
-            {{ proposals["tests"] }}
+        {% for url in proposal.tests %}
+        <li class="featurelist__item__tests">
+          <a
+            class="featurelist__item__tag"
+            id="test-{{ proposal.id }}-{{ forloop.index }}"
+            href="{{ url }}"
+            aria-labelledby="test-{{ proposal.id }}-{{ forloop.index }} {{ proposal.id }}"
+            title='{{ proposals["tests-alt"] }}'
+          >
+            {{ proposals["tests"] }}{% if proposal.tests.size > 1 %} {{
+            forloop.index }}{% endif %}
           </a>
         </li>
-        {% endfor %} {% endif %} {% if proposal['has-specification'] %}
-        <li class="featurelist__item__spec featurelist__item__tag">
+        {% endfor %} {% if proposal['has-specification'] %}
+        <li class="featurelist__item__spec">
           <a
+            class="featurelist__item__tag"
             id="spec-{{ proposal.id }}"
             href="https://tc39.es/{{ proposal.id }}"
             aria-labelledby="spec-{{ proposal.id }} {{ proposal.id }}"

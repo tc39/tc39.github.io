@@ -3,16 +3,8 @@
   "description": "Dieser Abschnitt enthält Vorschläge, die sich in Stufe 3 <a href=\"https://tc39.es/process-document/\">unseres Prozesses</a> befinden, was bedeutet, dass sie kurz vor der Fertigstellung stehen.",
   "how-to-read": {
     "title": "Wie man die Liste der Vorschläge liest",
-    "description": "Jeder Vorschlag enthält Links zu anderen Ressourcen. Die Tags repräsentieren die nachfolgend aufgeführten Attribute. Unten finden Sie eine Tabelle mit Beispiel-Tags und deren Bedeutungen. Alle Tags sind mit Tooltips ausgestattet, falls Sie Hilfe bei der Orientierung benötigen.",
-    "tags": {
-      "title": "Arten von Tags und was sie bedeuten",
-      "last-presented": "Zuletzt präsentiert",
-      "last-presented-fake-date": "Dezember 2018",
-      "tests": "Enthält Tests",
-      "spec": "Enthält Spezifikations-Text"
-    }
+    "description": "Klicken Sie auf den Titel eines Vorschlags, um sein Repository auf GitHub zu öffnen."
   },
-  "last-presented-alt": "Notizen aus der letzten Präsentation",
   "specification": "Spezifikation",
   "specification-alt": "Lesen Sie den Spezifikationstext",
   "tests": "Tests",

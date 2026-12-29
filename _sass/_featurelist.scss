@@ -2,7 +2,7 @@
 
 .featurelist {
   &__item__title a,
-  &__item__tag a,
+  &__item__tag,
   &__more a {
     display: inline-block;
     align-content: center;
@@ -44,32 +44,26 @@
     }
 
     &__tag {
-      --tag-color: #{variables.$color-dim-gray};
-
-      display: inline-block;
       max-inline-size: 100%;
+      padding: 1px 6px;
       font-size: 0.8rem;
+      line-height: 1.25;
+      color: white;
+      text-align: center;
+      text-decoration: none;
+      background-color: var(--tag-color);
+      border: 1px solid var(--tag-color);
+      border-radius: 10px;
 
-      a {
-        padding: 1px 6px;
-        line-height: 1.25;
-        color: white;
-        text-align: center;
-        text-decoration: none;
-        background-color: var(--tag-color);
-        border: 1px solid var(--tag-color);
-        border-radius: 10px;
+      &:focus-visible {
+        color: var(--tag-color);
+        background-color: transparent;
+      }
 
-        &:focus-visible {
+      @media (hover: hover) and (pointer: fine) {
+        &[href]:hover {
           color: var(--tag-color);
           background-color: transparent;
-        }
-
-        @media (hover: hover) and (pointer: fine) {
-          &:hover {
-            color: var(--tag-color);
-            background-color: transparent;
-          }
         }
       }
     }
@@ -95,10 +89,6 @@
 
     &__spec {
       --tag-color: #{variables.$tag-spec};
-    }
-
-    &__presented {
-      --tag-color: #{variables.$tag-presented};
     }
 
     &__desc {
