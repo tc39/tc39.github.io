@@ -4,11 +4,11 @@ The translation of the TC39 web page aims to make the work of TC39 more accessib
 
 ## Adding a translation of a feature
 
-To translate a feature, edit the [stage 3 file](_data/en/stage3.json) for that language. If a description field is empty, that proposal needs a translation. Once you finish the translation(s), you can open a pull request and ping a reviewer who can ok your translation.
+Edit `stage3.json` in your language directory. See the [English file](en/stage3.json) for the format. Open a pull request and ask a reviewer to check your translation.
 
 ## Adding support for a new language
 
-To add a new language, you will need to create a couple of files. A good way to get started is to clone the [english language directory](_data/en) or any other language to start with. Name the folder using the [Unicode BCP 47](https://www.unicode.org/reports/tr35/tr35.html#Canonical_Unicode_Locale_Identifiers) locale identifiers. We currently prefer language only identifiers, but can expand to regions as necessary.
+Copy the [English directory](en/) and name the copy after the [BCP 47 language tag](https://www.unicode.org/reports/tr35/tr35.html#Canonical_Unicode_Locale_Identifiers). Use a language code without a region where possible. Rename `en.11tydata.js` to match the directory and update `lang` and `locale` in that file.
 
 Once you have created your folder, you will want to translate all text into your language. You will also want to copy this readme file and translate it, so others can help you.
 

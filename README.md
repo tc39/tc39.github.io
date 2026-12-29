@@ -18,7 +18,7 @@ You can also take on issues and help us improve the site.
 
 Pull request titles should start with the issue number being addressed, followed by the change that was made. For example, `fix #32, add a footer`.
 
-If changes in the upstream master branch cause your PR to have conflicts, you should rebase your branch to master and force-push it to your repo (rather than doing a merge commit).
+If your pull request conflicts with upstream changes, rebase your branch onto `main`.
 
 ### Code style
 
@@ -49,4 +49,4 @@ We use Matrix to communicate. See [the Matrix guide](https://github.com/tc39/how
 
 ## Site Deployment
 
-We use github actions to deploy the website to the branch gh-pages. If there are any issues with the deployment, please ping @codehag and she will fix it.
+On each push to `main`, the [deployment workflow](.github/workflows/deploy.yml) builds the site and publishes `_site` to GitHub Pages.
