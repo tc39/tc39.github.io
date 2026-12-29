@@ -46,6 +46,8 @@
 
     &[aria-current="page"] {
       color: variables.$color-interaction-text;
+      text-decoration: underline 2px;
+      text-underline-offset: 0.2em;
       background: variables.$color-interaction-bg;
     }
   }
