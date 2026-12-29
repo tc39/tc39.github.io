@@ -1,19 +1,19 @@
 {
-  "title": "Aktuelle Kandidaten für die Spezifikation",
-  "description": "Dieser Abschnitt enthält Vorschläge, die sich in Stufe 3 <a href=\"https://tc39.es/process-document/\">unseres Prozesses</a> befinden, was bedeutet, dass sie kurz vor der Fertigstellung stehen.",
+  "title": "Aktuelle Vorschläge für die Spezifikation",
+  "description": "Diese Vorschläge haben <a href=\"https://tc39.es/process-document/\">Stufe 3 unseres Verfahrens</a> erreicht und stehen damit kurz vor dem Abschluss.",
   "how-to-read": {
-    "title": "Wie man die Liste der Vorschläge liest",
-    "description": "Klicken Sie auf den Titel eines Vorschlags, um sein Repository auf GitHub zu öffnen."
+    "title": "Hinweise zur Liste",
+    "description": "Der Titel jedes Vorschlags führt zum zugehörigen Repository auf GitHub."
   },
   "specification": "Spezifikation",
-  "specification-alt": "Lesen Sie den Spezifikationstext",
+  "specification-alt": "Spezifikationstext lesen",
   "tests": "Tests",
-  "tests-alt": "Patch zur Einführung von Tests im test262-Repository",
+  "tests-alt": "Neue Tests in test262 ansehen",
   "author": "Autor*in",
   "authors": "Autor*innen",
-  "champion": "Meister*in",
-  "champions": "Meister*innen",
-  "authors-and-champions": "Autor*innen und Meister*innen",
-  "see-more": "Siehe Vorschläge in allen Phasen",
-  "community_translations": "Diese Seite wird durch die Allgemeinheit übersetzt. Möchtest du dazu beitragen, dann wirf einen Blick auf unsere <a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">Richtlinien</a>."
+  "champion": "Im TC39 vertreten von",
+  "champions": "Im TC39 vertreten von",
+  "authors-and-champions": "Verfasst und im TC39 vertreten von",
+  "see-more": "Vorschläge aller Stufen ansehen",
+  "community_translations": "Die Community übersetzt diese Seite. Wie Sie mithelfen können, erfahren Sie in unseren <a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">Übersetzungsrichtlinien</a>."
 }

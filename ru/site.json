@@ -1,11 +1,11 @@
 {
-  "title": "Специфицируя JavaScript.",
+  "title": "Разрабатываем стандарт JavaScript.",
   "navigation": {
     "label": "Основное меню",
     "TC39": {
       "title": "TC39",
-      "agenda": "Повестки встреч",
-      "notes": "Протоколы встреч"
+      "agenda": "Повестки заседаний",
+      "notes": "Протоколы заседаний"
     },
     "specs": {
       "title": "Спецификации",
@@ -13,14 +13,14 @@
       "ecma-262": "ECMA-262, ECMAScript",
       "ecma-402": "ECMA-402, API интернационализации",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, Набор спецификаций ECMAScript"
+      "ecma-414": "ECMA-414, набор спецификаций ECMAScript"
     },
     "contribute": {
-      "title": "Сделать вклад",
-      "proposals": "Сделать вклад в спецификацию",
-      "tests": "Участвовать в написании тестов",
+      "title": "Принять участие",
+      "proposals": "Внести предложение",
+      "tests": "Написать тесты",
       "read": "Как читать спецификацию",
-      "discourse": "Присоединяйся к обсуждениям"
+      "discourse": "Присоединиться к обсуждению"
     },
     "state-of-proposals": "Статус предложений",
     "skip-content": "Перейти к содержанию"
@@ -32,10 +32,10 @@
     "proposals": "Предложения",
     "stage": "Этап {number}",
     "archives": "Архивы",
-    "process": "Процесс",
+    "process": "Как мы рассматриваем предложения",
     "coc": "Нормы поведения",
     "matrix-trademark": "Логотип Matrix — товарный знак <a href=\"https://matrix.org/\">The Matrix.org Foundation</a>. Его использование не означает одобрения со стороны фонда или связи с ним.",
-    "feedback": "Мы будем благодарны обратной связи.",
-    "feedback-prompt": "Пожалуйста, <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">откройте issue</a> в <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">репозитории нашего сайта</a>."
+    "feedback": "Помогите нам улучшить сайт.",
+    "feedback-prompt": "<a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">Оставьте отзыв</a> в <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">репозитории сайта</a>."
   }
 }

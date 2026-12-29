@@ -1,19 +1,19 @@
 {
-  "title": "現在の仕様候補一覧",
-  "description": "このセクションでは、<a href=\"https://tc39.es/process-document/\">我々のプロセス</a>においてステージ3に到達している、つまり完了が近いプロポーザルを紹介しています。",
+  "title": "仕様への採用候補",
+  "description": "<a href=\"https://tc39.es/process-document/\">TC39の標準化プロセス</a>でステージ3に進んだプロポーザルを紹介します。いずれも仕様がほぼ固まっています。",
   "how-to-read": {
     "title": "プロポーザル一覧の読み方",
     "description": "プロポーザル名を選ぶと、GitHubのリポジトリが開きます。"
   },
   "specification": "仕様",
-  "specification-alt": "仕様文を読む",
+  "specification-alt": "仕様案を読む",
   "tests": "テスト",
-  "tests-alt": "test262のリポジトリにテストを追加するパッチ",
-  "author": "提出者",
-  "authors": "提出者",
-  "champion": "支持者",
-  "champions": "支持者",
-  "authors-and-champions": "提出者、及び支持者",
+  "tests-alt": "test262に追加されたテストを見る",
+  "author": "提案者",
+  "authors": "提案者",
+  "champion": "推進者",
+  "champions": "推進者",
+  "authors-and-champions": "提案者・推進者",
   "see-more": "全ステージのプロポーザルを見る",
-  "community_translations": "このページはコミュニティによって翻訳されています。貢献したい場合は、<a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">ガイドライン</a>をお読みください。"
+  "community_translations": "このページはコミュニティの有志が翻訳しています。翻訳に参加するには、<a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">ガイドライン</a>をご覧ください。"
 }

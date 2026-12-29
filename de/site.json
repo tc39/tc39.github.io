@@ -1,11 +1,11 @@
 {
-  "title": "JavaScript entwerfen.",
+  "title": "JavaScript standardisieren.",
   "navigation": {
     "label": "Hauptmenü",
     "TC39": {
       "title": "TC39",
-      "agenda": "Tagesordnung",
-      "notes": "Mitschriften"
+      "agenda": "Tagesordnungen",
+      "notes": "Sitzungsprotokolle"
     },
     "specs": {
       "title": "Spezifikationen",
@@ -17,25 +17,25 @@
     },
     "contribute": {
       "title": "Mitmachen",
-      "proposals": "Zu Vorschlägen beitragen",
-      "tests": "Zu Tests beitragen",
-      "read": "Lesen der Spezifikation",
-      "discourse": "An Diskussionen teilnehmen"
+      "proposals": "An Vorschlägen mitarbeiten",
+      "tests": "Tests beisteuern",
+      "read": "Die Spezifikation lesen",
+      "discourse": "Im Forum mitdiskutieren"
     },
     "state-of-proposals": "Vorschläge",
     "skip-content": "Zum Inhalt springen"
   },
   "footer": {
     "label": "Informationen zur Website",
-    "connect": "Vernetzen",
+    "connect": "Community",
     "standards": "Standards",
     "proposals": "Vorschläge",
     "stage": "Stufe {number}",
     "archives": "Archiv",
-    "process": "Prozess",
+    "process": "Unser Verfahren",
     "coc": "Verhaltenskodex",
     "matrix-trademark": "Das Matrix-Logo ist eine Marke der <a href=\"https://matrix.org/\">The Matrix.org Foundation</a>. Seine Verwendung bedeutet weder eine Unterstützung durch die Stiftung noch eine Verbindung zu ihr.",
-    "feedback": "Wir sind auf der Suche nach Feedback.",
-    "feedback-prompt": "Bitte öffnen Sie <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">ein Issue </a> in <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">unserem Website-Repository</a>."
+    "feedback": "Wir freuen uns über Ihr Feedback zur Website.",
+    "feedback-prompt": "Erstellen Sie <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">ein Issue</a> im <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">GitHub-Repository der Website</a>."
   }
 }
