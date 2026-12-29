@@ -32,7 +32,7 @@
     "description": "该提案提供了一种在类的定义时执行额外初始化代码的办法。这不是公共字段的替代品，因为公共字段提供了可静态分析的信息、能被装饰器装饰。这被用于解决一些现有的问题。"
   },
   "proposal-error-cause": {
-    "title": "Error Cause",
+    "title": "错误原因",
     "description": "Error 是用来表示异常的对象。为了帮助诊断，错误会包含错误消息等上下文信息。如果错误是从更深层的内部方法中抛出的，目前没有方法来简单的附加额外信息。这个提案添加了 cause 来表明这个错误的来源错误。"
   },
   "proposal-temporal": {
@@ -52,11 +52,11 @@
     "description": "该提案允许在数组中找到第一个或最后一个满足条件的元素的值或者索引。"
   },
   "proposal-shadowrealm": {
-    "title": "ShadowRealm API",
+    "title": "<code>ShadowRealm</code> 提供的独立全局环境",
     "description": "ShadowRealms 是一个独立的全局环境，拥有它自己的全局对象和内置函数。"
   },
   "proposal-array-grouping": {
-    "title": "Array Grouping",
+    "title": "数组元素分组",
     "description": "该提案使给数组分组更加容易。"
   },
   "proposal-source-phase-imports": {
