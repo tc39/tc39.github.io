@@ -4,7 +4,11 @@ The translation of the TC39 web page aims to make the work of TC39 more accessib
 
 ## Adding a translation of a feature
 
-Edit `stage3.json` in your language directory. See the [English file](en/stage3.json) for the format. Open a pull request and ask a reviewer to check your translation.
+Find the proposal in the [TC39 dataset](https://tc39.es/dataset/proposals.json). The site lists proposals whose `stage` is `3`.
+
+Use the proposal's `id` as the key in your language's `stage3.json`. Add a translated `title`, a `description`, or both. See the [Japanese translation](ja/stage3.json) for an example. Leave untranslated fields out so the site can use the current English text from the dataset.
+
+Open a pull request and ask a reviewer to check your translation.
 
 ## Adding support for a new language
 

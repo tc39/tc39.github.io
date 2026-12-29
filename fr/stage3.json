@@ -1,7 +1,7 @@
 {
   "proposal-regexp-legacy-features": {
     "title": "Fonctionnalités RegExp héritées en JavaScript",
-    "description": "Il s'agit d'un projet de spécification pour les fonctionnalités RegExp héritées (obsolètes) en JavaScript, c'est-à-dire les propriétés statiques du constructeur comme <code>RegExp.$1</code> ainsi que la méthode <code>RegExp.prototype.compile</code> méthode."
+    "description": "Ce projet de spécification décrit les fonctionnalités obsolètes de RegExp en JavaScript, notamment les propriétés statiques du constructeur comme <code>RegExp.$1</code> et la méthode <code>RegExp.prototype.compile</code>."
   },
   "proposal-hashbang": {
     "title": "Grammaire HashBang",

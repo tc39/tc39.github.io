@@ -46,12 +46,16 @@
   </div>
 </article>
 
-{% for proposal in stages %}
+{% for proposal in stages %} {% assign translation = stage3[proposal.id] %}
 <article class="featurelist__item">
   <div class="featurelist__item__intro">
     <header class="featurelist__item__header">
       <h4 class="featurelist__item__title">
-        <a href="{{ proposal.url }}">{{ proposal.name }}</a>
+        <a href="{{ proposal.url }}">
+          {% if translation.title != blank %} {{ translation.title }} {% else %}
+          <span lang="en">{{ proposal.name }}</span>
+          {% endif %}
+        </a>
       </h4>
       {% if proposal.tests.size > 0 or proposal['has-specification'] %}
       <ul class="featurelist__item__tags">
@@ -85,7 +89,13 @@
       proposals["champion"] }} {% endif %} {{ proposal.champions | join: ", " }}
       {% endif %} {% endif %}
     </div>
-    <div class="featurelist__item__desc">{{ proposal.description }}</div>
+    {% if translation.description != blank %}
+    <div class="featurelist__item__desc">{{ translation.description }}</div>
+    {% elsif proposal.description != blank %}
+    <div class="featurelist__item__desc" lang="en">
+      {{ proposal.description }}
+    </div>
+    {% endif %}
   </div>
 </article>
 {% endfor %}
