@@ -11,9 +11,9 @@
       "title": "Spezifikationen",
       "proposals": "Aktive Vorschläge",
       "ecma-262": "ECMA-262, ECMAScript",
-      "ecma-402": "ECMA-402, Intl API",
+      "ecma-402": "ECMA-402, Intl-API",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, ECMAScript Specification Suite"
+      "ecma-414": "ECMA-414, Sammlung der ECMAScript-Spezifikationen"
     },
     "contribute": {
       "title": "Mitmachen",
@@ -30,9 +30,10 @@
     "connect": "Vernetzen",
     "standards": "Standards",
     "proposals": "Vorschläge",
+    "stage": "Stufe {number}",
     "archives": "Archiv",
     "process": "Prozess",
-    "coc": "Code of Conduct",
+    "coc": "Verhaltenskodex",
     "matrix-trademark": "Das Matrix-Logo ist eine Marke der <a href=\"https://matrix.org/\">The Matrix.org Foundation</a>. Seine Verwendung bedeutet weder eine Unterstützung durch die Stiftung noch eine Verbindung zu ihr.",
     "feedback": "Wir sind auf der Suche nach Feedback.",
     "feedback-prompt": "Bitte öffnen Sie <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">ein Issue </a> in <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">unserem Website-Repository</a>."

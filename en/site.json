@@ -30,6 +30,7 @@
     "connect": "Connect",
     "standards": "Standards",
     "proposals": "Proposals",
+    "stage": "Stage {number}",
     "archives": "Archives",
     "process": "Process",
     "coc": "Code of Conduct",
