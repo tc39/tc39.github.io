@@ -5,8 +5,7 @@
     "TC39": {
       "title": "TC39",
       "agenda": "会议日程",
-      "notes": "会议记录",
-      "sub-menu": "展开 “TC39” 的子列表"
+      "notes": "会议记录"
     },
     "specs": {
       "title": "规范文件",
@@ -14,35 +13,21 @@
       "ecma-262": "ECMA-262, ECMAScript",
       "ecma-402": "ECMA-402, 国际化 API",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, ECMAScript 规范套件",
-      "sub-menu": "展开 “规范文件” 的子列表"
+      "ecma-414": "ECMA-414, ECMAScript 规范套件"
     },
     "contribute": {
       "title": "贡献",
       "proposals": "贡献规范正文",
       "tests": "贡献 test262 测试",
       "read": "如何阅读规范文件",
-      "discourse": "ES Discourse 论坛",
-      "sub-menu": "展开 “贡献” 的子列表"
-    },
-    "language": {
-      "title": "语言",
-      "url": "/zh-Hans",
-      "languages": [
-        { "title": "English", "url": "/" },
-        { "title": "Deutsch", "url": "/de" },
-        { "title": "日本語", "url": "/ja" },
-        { "title": "Русский", "url": "/ru" }
-      ]
+      "discourse": "ES Discourse 论坛"
     },
     "state-of-proposals": "提案进展概要",
-    "skip-content": "跳转到正文",
-    "open": "打开菜单"
+    "skip-content": "跳转到正文"
   },
   "footer": {
     "label": "网站信息",
     "connect": "联系我们",
-    "contribute": "贡献",
     "standards": "标准文件",
     "proposals": "语言提案",
     "archives": "历史存档",

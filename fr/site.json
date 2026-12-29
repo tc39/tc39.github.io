@@ -5,8 +5,7 @@
     "TC39": {
       "title": "TC39",
       "agenda": "Ordres du jour",
-      "notes": "Comptes rendus",
-      "sub-menu": "Basculer le sous-menu pour TC39"
+      "notes": "Comptes rendus"
     },
     "specs": {
       "title": "Specs",
@@ -14,20 +13,17 @@
       "ecma-262": "ECMA-262, ECMAScript",
       "ecma-402": "ECMA-402, Intl API",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, ECMAScript Specification Suite",
-      "sub-menu": "Basculer le sous-menu pour les spécifications"
+      "ecma-414": "ECMA-414, ECMAScript Specification Suite"
     },
     "contribute": {
       "title": "Contribuer",
       "proposals": "Contribuer aux propositions",
       "tests": "Contribuer aux tests",
       "read": "Lecture de la spécification",
-      "discourse": "Rejoignez le débat",
-      "sub-menu": "Basculer le sous-menu pour Contribuer"
+      "discourse": "Rejoignez le débat"
     },
     "state-of-proposals": "État des propositions",
-    "skip-content": "Aller au contenu",
-    "open": "Ouvrir le menu"
+    "skip-content": "Aller au contenu"
   },
   "footer": {
     "label": "Informations sur le site",

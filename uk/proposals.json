@@ -9,28 +9,11 @@
   "specification-alt": "Прочитати текст специфікації",
   "tests": "Тести",
   "tests-alt": "Патч із тестами у репозиторії test262",
-  "show-example": "Показати приклад",
   "author": "Автор",
   "authors": "Автори",
   "champion": "Чемпіон",
   "champions": "Чемпіони",
   "authors-and-champions": "Автори та чемпиони",
   "see-more": "Пропозиції на усіх етапах",
-  "needs_translation": "Потребує перекладу",
-  "needs_translation_url": "https://github.com/tc39/tc39.github.io/blob/main/translation.md",
-  "community_translations": "Ця сторінка перекладена спільнотою. Якщо Ви бажаєте зробити внесок, прочитайте наші <a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">довідники</a>.",
-  "months": {
-    "1": "січень",
-    "2": "лютий",
-    "3": "березень",
-    "4": "квітень",
-    "5": "травень",
-    "6": "червень",
-    "7": "липень",
-    "8": "серпень",
-    "9": "вересень",
-    "10": "жовтень",
-    "11": "листопад",
-    "12": "грудень"
-  }
+  "community_translations": "Ця сторінка перекладена спільнотою. Якщо Ви бажаєте зробити внесок, прочитайте наші <a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">довідники</a>."
 }

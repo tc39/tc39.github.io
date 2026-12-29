@@ -5,8 +5,7 @@
     "TC39": {
       "title": "TC39",
       "agenda": "議題",
-      "notes": "議事録",
-      "sub-menu": "TC39のサブメニューを表示する"
+      "notes": "議事録"
     },
     "specs": {
       "title": "仕様",
@@ -14,20 +13,17 @@
       "ecma-262": "ECMA-262, ECMAScript",
       "ecma-402": "ECMA-402, Intl API",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, ECMAScript Specification Suite",
-      "sub-menu": "仕様のサブメニューを表示する"
+      "ecma-414": "ECMA-414, ECMAScript Specification Suite"
     },
     "contribute": {
       "title": "コントリビュート",
       "proposals": "プロポーザルへのコントリビュートについて",
       "tests": "テストケースへのコントリビュートについて",
       "read": "仕様の読み方について",
-      "discourse": "Discourseに参加する",
-      "sub-menu": "コントリビュートのサブメニューを表示する"
+      "discourse": "Discourseに参加する"
     },
     "state-of-proposals": "プロポーザルの状態",
-    "skip-content": "本文へ移動",
-    "open": "メニューを表示する"
+    "skip-content": "本文へ移動"
   },
   "footer": {
     "label": "サイト情報",
