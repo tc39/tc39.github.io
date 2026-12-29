@@ -11,6 +11,6 @@
   },
   "specs": {
     "title": "仕様",
-    "desc": "我々はJavaScript(正式には、ECMAScript)の仕様を<a href=\"https://github.com/tc39/ecma262/\">GitHub</a>上で開発し、2ヶ月ごとにミーティングを行い、プロポーザルについて議論しています。このプロセスの詳細については、新しい言語機能のプロポーザルの<a href=\"https://tc39.es/process-document/\">5つのステージ</a>を参照してください。より詳細な情報については、ミーティングの<a href=\"https://github.com/tc39/agendas/\">議題</a>と<a href=\"https://github.com/tc39/notes/\">議事録</a>をご覧ください。"
+    "desc": "我々はJavaScript(正式には、ECMAScript)の仕様を<a href=\"https://github.com/tc39/ecma262/\">GitHub</a>上で開発し、2ヶ月ごとにミーティングを行い、プロポーザルについて議論しています。このプロセスの詳細については、新しい言語機能のプロポーザルの<a href=\"https://tc39.es/process-document/\">6つのステージ</a>を参照してください。より詳細な情報については、ミーティングの<a href=\"https://github.com/tc39/agendas/\">議題</a>と<a href=\"https://github.com/tc39/notes/\">議事録</a>をご覧ください。"
   }
 }
