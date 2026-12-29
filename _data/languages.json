@@ -1,30 +1,37 @@
 [
   {
     "title": "English",
-    "id": "en"
+    "id": "en",
+    "url": "/"
   },
   {
     "title": "Deutsch",
-    "id": "de"
+    "id": "de",
+    "url": "/de/"
   },
   {
     "title": "简体中文",
-    "id": "zh-Hans"
+    "id": "zh-Hans",
+    "url": "/zh-Hans/"
   },
   {
     "title": "日本語",
-    "id": "ja"
+    "id": "ja",
+    "url": "/ja/"
   },
   {
     "title": "Русский",
-    "id": "ru"
+    "id": "ru",
+    "url": "/ru/"
   },
   {
     "title": "Українська",
-    "id": "uk"
+    "id": "uk",
+    "url": "/uk/"
   },
   {
     "title": "Français",
-    "id": "fr"
+    "id": "fr",
+    "url": "/fr/"
   }
 ]

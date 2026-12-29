@@ -102,9 +102,6 @@
     </a>
   </li>
   <li class="menu-item menu-item-language">
-    {% assign current_language = languages | find_exp: "item", "item.id == lang
-    or item.id == site.lang" %} {% assign current_language_id =
-    current_language.id | default: lang | default: site.default_lang %}
     <details class="menu-dropdown" name="navigation">
       <summary class="menu-link menu-toggle">
         {{ current_language.title }}
@@ -114,10 +111,10 @@
         <li>
           <a
             class="menu-link"
-            href="{% if language.id == site.default_lang %}/{% else %}/{{ language.id }}/{% endif %}"
+            href="{{ language.url }}"
             lang="{{ language.id }}"
             hreflang="{{ language.id }}"
-            aria-current="{% if language.id == current_language_id %}page{% else %}false{% endif %}"
+            aria-current="{% if language.id == lang %}page{% else %}false{% endif %}"
           >
             {{ language.title }}
           </a>
