@@ -1,7 +1,7 @@
 @use "variables";
 
 .logo-box {
-  flex-shrink: 0;
+  flex: none;
 
   img {
     display: block;

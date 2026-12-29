@@ -50,8 +50,10 @@
   }
 
   .connect svg {
-    flex-shrink: 0;
-    fill: variables.$color-text;
+    flex: none;
+    inline-size: 1.5rem;
+    block-size: 1.5rem;
+    fill: currentcolor;
   }
 
   .grid-end {
