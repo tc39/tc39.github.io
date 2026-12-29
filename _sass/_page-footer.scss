@@ -14,7 +14,7 @@
     display: grid;
     gap: 32px;
 
-    @media (width >= 600px) {
+    @media (width >= 37.5em) {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 

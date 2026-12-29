@@ -17,9 +17,9 @@ body {
   padding: 0;
   margin: 0;
   font-family: "Open Sans", sans-serif;
-  font-size: 16px;
   font-weight: variables.$font-weight-regular;
   line-height: 1.65;
+  overflow-wrap: anywhere;
   background: variables.$color-bg;
 }
 
@@ -33,11 +33,10 @@ body {
 .page-title {
   min-width: 0;
   margin: 0;
-  font-size: 28px;
+  font-size: 1.75rem;
   font-weight: 600;
   line-height: 1.25;
   text-wrap: balance;
-  overflow-wrap: anywhere;
 }
 
 @media (min-width: variables.$bp-tablet) {
@@ -46,6 +45,6 @@ body {
   }
 
   .page-title {
-    font-size: 40px;
+    font-size: 2.5rem;
   }
 }
