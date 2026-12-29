@@ -40,12 +40,5 @@
     "matrix-trademark": "The Matrix logo is a trademark of <a href=\"https://matrix.org/\">The Matrix.org Foundation</a>. Its use does not imply endorsement or affiliation.",
     "feedback": "We are looking for feedback.",
     "feedback-prompt": "Please <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">open an issue</a> in <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">our site repository</a>."
-  },
-  "links": {
-    "coc": "https://tc39.es/code-of-conduct",
-    "process": "https://tc39.es/process-document",
-    "contribute-to-proposals": "https://github.com/tc39/ecma262/blob/main/CONTRIBUTING.md#new-feature-proposals",
-    "contribute-to-tests": "https://github.com/tc39/test262/blob/main/CONTRIBUTING.md",
-    "discourse": "https://es.discourse.group/"
   }
 }

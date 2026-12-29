@@ -51,12 +51,5 @@
     "matrix-trademark": "Matrix 标志是 <a href=\"https://matrix.org/\">The Matrix.org Foundation</a> 的商标。使用该标志并不代表基金会的认可或与基金会存在关联。",
     "feedback": "我们正在寻找反馈",
     "feedback-prompt": "请通过本链接 <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">提交您的问题</a>。"
-  },
-  "links": {
-    "coc": "https://tc39.es/code-of-conduct",
-    "process": "https://tc39.es/process-document",
-    "contribute-to-proposals": "https://github.com/tc39/ecma262/blob/main/CONTRIBUTING.md#new-feature-proposals",
-    "contribute-to-tests": "https://github.com/tc39/test262/blob/main/CONTRIBUTING.md",
-    "discourse": "https://es.discourse.group/"
   }
 }

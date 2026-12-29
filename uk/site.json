@@ -41,12 +41,5 @@
     "matrix-trademark": "Логотип Matrix є торговельною маркою <a href=\"https://matrix.org/\">The Matrix.org Foundation</a>. Його використання не означає схвалення з боку фонду чи зв’язку з ним.",
     "feedback": "Ми будемо вдячні за зворотній зв'язок.",
     "feedback-prompt": "Будь ласка, <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">відкрийте issue</a> у <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">репозиторії нашого сайту</a>."
-  },
-  "links": {
-    "coc": "https://tc39.es/code-of-conduct",
-    "process": "https://tc39.es/process-document",
-    "contribute-to-proposals": "https://github.com/tc39/ecma262/blob/main/CONTRIBUTING.md#new-feature-proposals",
-    "contribute-to-tests": "https://github.com/tc39/test262/blob/main/CONTRIBUTING.md",
-    "discourse": "https://es.discourse.group/"
   }
 }
