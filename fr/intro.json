@@ -11,6 +11,6 @@
   },
   "specs": {
     "title": "Specs",
-    "desc": "Nous développons la spécification de JavaScript (officiellement ECMAScript) <a href=\"https://github.com/tc39/ecma262/\">sur GitHub</a>. Nous nous réunissons tous les deux mois pour discuter des propositions. Pour en savoir plus sur le processus, consultez les <a href=\"https://tc39.es/process-document/\">cinq étapes</a> que suivent les <a href=\"https://github.com/tc39/proposals/\">propositions de nouvelles fonctionnalités du langage</a>. Consultez aussi les <a href=\"https://github.com/tc39/agendas/\">ordres du jour</a> et les <a href=\"https://github.com/tc39/notes/\">comptes rendus</a> de nos réunions."
+    "desc": "Nous développons la spécification de JavaScript (officiellement ECMAScript) <a href=\"https://github.com/tc39/ecma262/\">sur GitHub</a>. Nous nous réunissons tous les deux mois pour discuter des propositions. Pour en savoir plus sur le processus, consultez les <a href=\"https://tc39.es/process-document/\">six étapes</a> que suivent les <a href=\"https://github.com/tc39/proposals/\">propositions de nouvelles fonctionnalités du langage</a>. Consultez aussi les <a href=\"https://github.com/tc39/agendas/\">ordres du jour</a> et les <a href=\"https://github.com/tc39/notes/\">comptes rendus</a> de nos réunions."
   }
 }

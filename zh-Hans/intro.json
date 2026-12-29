@@ -11,6 +11,6 @@
   },
   "specs": {
     "title": "规范文件",
-    "desc": "我们在 <a href=\"https://github.com/tc39/ecma262/\">GitHub</a> 上开发 JavaScript（正式名称为 ECMAScript）规范，每两个月开会讨论一次提案。要了解更多关于这个过程的信息，请查看<a href=\"https://tc39.es/process-document/\">新语言功能提案的五个阶段</a>。请参阅我们的<a href=\"https://github.com/tc39/agendas/\">会议议程</a>和<a href=\"https://github.com/tc39/notes/\">会议记录</a>，了解更多信息。"
+    "desc": "我们在 <a href=\"https://github.com/tc39/ecma262/\">GitHub</a> 上开发 JavaScript（正式名称为 ECMAScript）规范，每两个月开会讨论一次提案。要了解更多关于这个过程的信息，请查看<a href=\"https://tc39.es/process-document/\">新语言功能提案的六个阶段</a>。请参阅我们的<a href=\"https://github.com/tc39/agendas/\">会议议程</a>和<a href=\"https://github.com/tc39/notes/\">会议记录</a>，了解更多信息。"
   }
 }
