@@ -1,7 +1,7 @@
 {
   "proposal-regexp-legacy-features": {
     "title": "Veraltete RegExp-Funktionen in JavaScript",
-    "description": "Dies ist ein Spezifikationsentwurf für die veralteten (deprecated) RegExp-Features in JavaScript, d.h. statische Eigenschaften des Konstruktors wie RegExp.$1 sowie die RegExp.prototype.compile-Methode."
+    "description": "Dies ist ein Spezifikationsentwurf für die veralteten (deprecated) RegExp-Features in JavaScript, d.h. statische Eigenschaften des Konstruktors wie <code>RegExp.$1</code> sowie die <code>RegExp.prototype.compile</code>-Methode."
   },
   "proposal-hashbang": {
     "title": "Hashbang Grammatik",

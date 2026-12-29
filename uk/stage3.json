@@ -1,7 +1,7 @@
 {
   "proposal-regexp-legacy-features": {
     "title": "Застарілі можливості RegExp в JavaScript",
-    "description": "Чернетка специфікації для застарілих можливостей RegExp в JavaScript, тобто статичних властивостей конструктора виду RegExp.$1, а також методу RegExp.prototype.compile."
+    "description": "Чернетка специфікації для застарілих можливостей RegExp в JavaScript, тобто статичних властивостей конструктора виду <code>RegExp.$1</code>, а також методу <code>RegExp.prototype.compile</code>."
   },
   "proposal-hashbang": {
     "title": "Граматика Hashbang",
