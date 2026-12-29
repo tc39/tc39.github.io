@@ -1,7 +1,7 @@
 {
-  "title": "Spécifier le JavaScript.",
+  "title": "Définir JavaScript.",
   "navigation": {
-    "label": "Principale",
+    "label": "Menu principal",
     "TC39": {
       "title": "TC39",
       "agenda": "Ordres du jour",
@@ -13,29 +13,29 @@
       "ecma-262": "ECMA-262, ECMAScript",
       "ecma-402": "ECMA-402, API Intl",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, Ensemble des spécifications ECMAScript"
+      "ecma-414": "ECMA-414, ensemble des spécifications ECMAScript"
     },
     "contribute": {
       "title": "Contribuer",
       "proposals": "Contribuer aux propositions",
-      "tests": "Contribuer aux tests",
-      "read": "Lecture de la spécification",
-      "discourse": "Rejoignez le débat"
+      "tests": "Écrire des tests",
+      "read": "Lire la spécification",
+      "discourse": "Participer aux discussions"
     },
     "state-of-proposals": "État des propositions",
     "skip-content": "Aller au contenu"
   },
   "footer": {
     "label": "Informations sur le site",
-    "connect": "Connecter",
+    "connect": "Communauté",
     "standards": "Normes",
     "proposals": "Propositions",
     "stage": "Étape {number}",
     "archives": "Archives",
-    "process": "Procédure",
-    "coc": "Code de Conduite",
+    "process": "Processus de normalisation",
+    "coc": "Code de conduite",
     "matrix-trademark": "Le logo Matrix est une marque de <a href=\"https://matrix.org/\">The Matrix.org Foundation</a>. Son utilisation n’implique ni approbation ni affiliation.",
-    "feedback": "Nous sommes à la recherche de commentaires.",
-    "feedback-prompt": "S'il vous plaît <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">ouvrez une issue</a> dans <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">le dépôt de notre site</a>."
+    "feedback": "Votre avis sur ce site nous intéresse.",
+    "feedback-prompt": "<a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">Ouvrez une issue</a> dans <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">le dépôt GitHub du site</a>."
   }
 }

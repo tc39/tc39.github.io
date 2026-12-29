@@ -1,6 +1,6 @@
 {
-  "title": "Candidats actuels pour la spécification",
-  "description": "Cette section présente les propositions qui sont à l'étape 3 de <a href=\"https://tc39.es/process-document/\">nos processus</a>, ce qui signifie qu'elles sont presque terminées.",
+  "title": "Propositions à l'étape 3",
+  "description": "À ce stade du <a href=\"https://tc39.es/process-document/\">processus de normalisation</a>, les propositions sont presque prêtes à intégrer la spécification.",
   "how-to-read": {
     "title": "Comment lire la liste des propositions",
     "description": "Sélectionnez le titre d’une proposition pour ouvrir son dépôt sur GitHub."
@@ -8,12 +8,12 @@
   "specification": "Spécification",
   "specification-alt": "Lire le texte de la spécification",
   "tests": "Tests",
-  "tests-alt": "Correctif introduisant des tests dans le référentiel test262",
+  "tests-alt": "Voir les tests ajoutés au dépôt test262",
   "author": "Auteur",
   "authors": "Auteurs",
-  "champion": "Champion",
-  "champions": "Champions",
-  "authors-and-champions": "Auteurs et champions",
-  "see-more": "Voir les propositions à toutes les étapes",
-  "community_translations": "Cette page est traduite par la communauté. Si vous souhaitez contribuer, lisez nos <a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">directives</a>."
+  "champion": "Porteur de la proposition",
+  "champions": "Porteurs de la proposition",
+  "authors-and-champions": "Proposition rédigée et portée par",
+  "see-more": "Voir toutes les propositions par étape",
+  "community_translations": "La communauté traduit cette page. Pour participer, consultez notre <a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">guide de traduction</a>."
 }

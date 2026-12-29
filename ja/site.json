@@ -1,5 +1,5 @@
 {
-  "title": "JavaScriptを定義する。",
+  "title": "JavaScriptの仕様をつくる。",
   "navigation": {
     "label": "メイン",
     "TC39": {
@@ -16,26 +16,26 @@
       "ecma-414": "ECMA-414, ECMAScript仕様集"
     },
     "contribute": {
-      "title": "コントリビュート",
-      "proposals": "プロポーザルへのコントリビュートについて",
-      "tests": "テストケースへのコントリビュートについて",
-      "read": "仕様の読み方について",
+      "title": "参加方法",
+      "proposals": "新しい言語機能を提案する",
+      "tests": "テストを追加する",
+      "read": "仕様の読み方",
       "discourse": "Discourseに参加する"
     },
-    "state-of-proposals": "プロポーザルの状態",
+    "state-of-proposals": "プロポーザルの進捗",
     "skip-content": "本文へ移動"
   },
   "footer": {
     "label": "サイト情報",
-    "connect": "繋がる",
-    "standards": "標準",
+    "connect": "コミュニティ",
+    "standards": "標準規格",
     "proposals": "プロポーザル一覧",
     "stage": "ステージ{number}",
     "archives": "アーカイブ",
-    "process": "プロセス",
+    "process": "標準化の流れ",
     "coc": "行動規範",
     "matrix-trademark": "Matrix のロゴは <a href=\"https://matrix.org/\">The Matrix.org Foundation</a> の商標です。ロゴの使用は、同財団による推奨や提携を意味するものではありません。",
-    "feedback": "フィードバックを募集しています。",
-    "feedback-prompt": "ご意見等は<a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">このサイトのリポジトリ</a>に<a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">issueを開いて</a>ください。"
+    "feedback": "このサイトへのご意見をお寄せください。",
+    "feedback-prompt": "<a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">このサイトのGitHubリポジトリ</a>で<a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">Issueを作成</a>してください。"
   }
 }

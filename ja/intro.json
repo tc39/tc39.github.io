@@ -1,16 +1,16 @@
 {
   "TC39": {
     "title": "TC39",
-    "desc": "Ecma InternationalのTC39は、JavaScript開発者、実装者、専門家などのグループで、JavaScriptの仕様をメンテナンスし発展させるためにコミュニティと協力しています。",
-    "membership": "我々は<br/>{ecma}<br/>所属の委員会です。"
+    "desc": "Ecma InternationalのTC39には、JavaScriptの開発者やエンジンの実装者、研究者などが参加しています。コミュニティと協力してJavaScriptの仕様を整備し、改良を重ねています。",
+    "membership": "TC39は<br/>{ecma}<br/>の技術委員会です。"
   },
   "contribute": {
-    "title": "コントリビュート",
-    "desc": "既存のプロポーザルに対するフィードバック、ドキュメントの改善、テスト、実装、さらには言語機能に関するアイデアなど、JavaScriptコミュニティからのコントリビュートをTC39は歓迎します。詳細については、<a href=\"https://github.com/tc39/ecma262/blob/main/CONTRIBUTING.md\">コントリビュータガイド</a>をご覧ください。",
-    "join-ecma": "TC39のミーティングにメンバーとして参加するには、<a href=\"https://ecma-international.org/memento/join.htm\">Ecmaに参加</a>してください。"
+    "title": "参加方法",
+    "desc": "TC39では、既存のプロポーザルへのご意見や、新しい言語機能のアイデアを募集しています。ドキュメントの改善やテストの作成、新機能の実装にもぜひご参加ください。詳しくは<a href=\"https://github.com/tc39/ecma262/blob/main/CONTRIBUTING.md\">コントリビューターガイド</a>をご覧ください。",
+    "join-ecma": "メンバーとしてTC39の会議に参加するには、<a href=\"https://ecma-international.org/memento/join.htm\">Ecmaへの入会</a>が必要です。"
   },
   "specs": {
     "title": "仕様",
-    "desc": "我々はJavaScript(正式には、ECMAScript)の仕様を<a href=\"https://github.com/tc39/ecma262/\">GitHubのecma262リポジトリ</a>で開発し、2ヶ月ごとにミーティングを行い、プロポーザルについて議論しています。このプロセスの詳細については、<a href=\"https://github.com/tc39/proposals/\">新しい言語機能のプロポーザル</a>がたどる<a href=\"https://tc39.es/process-document/\">6つのステージ</a>を参照してください。より詳細な情報については、ミーティングの<a href=\"https://github.com/tc39/agendas/\">議題</a>と<a href=\"https://github.com/tc39/notes/\">議事録</a>をご覧ください。"
+    "desc": "TC39は<a href=\"https://github.com/tc39/ecma262/\">GitHubのecma262リポジトリ</a>でJavaScript（正式名称はECMAScript）の仕様を策定しています。2か月ごとに会議を開き、<a href=\"https://github.com/tc39/proposals/\">新機能のプロポーザル</a>について議論します。標準化のプロセスは<a href=\"https://tc39.es/process-document/\">6つのステージ</a>に分かれています。各会議の<a href=\"https://github.com/tc39/agendas/\">議題</a>と<a href=\"https://github.com/tc39/notes/\">議事録</a>も公開しています。"
   }
 }

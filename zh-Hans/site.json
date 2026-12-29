@@ -1,28 +1,28 @@
 {
-  "title": "标准化 JavaScript",
+  "title": "制定 JavaScript 规范",
   "navigation": {
     "label": "主菜单",
     "TC39": {
       "title": "TC39",
-      "agenda": "会议日程",
+      "agenda": "会议议程",
       "notes": "会议记录"
     },
     "specs": {
-      "title": "规范文件",
+      "title": "规范",
       "proposals": "进行中的提案",
       "ecma-262": "ECMA-262, ECMAScript",
       "ecma-402": "ECMA-402, 国际化 API",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, ECMAScript 规范套件"
+      "ecma-414": "ECMA-414, ECMAScript 规范集"
     },
     "contribute": {
-      "title": "贡献",
-      "proposals": "贡献规范正文",
-      "tests": "贡献 test262 测试",
-      "read": "如何阅读规范文件",
+      "title": "如何参与",
+      "proposals": "提交新特性提案",
+      "tests": "为 test262 添加测试",
+      "read": "如何阅读规范",
       "discourse": "ES Discourse 论坛"
     },
-    "state-of-proposals": "提案进展概要",
+    "state-of-proposals": "提案进展",
     "skip-content": "跳转到正文"
   },
   "footer": {
@@ -32,10 +32,10 @@
     "proposals": "语言提案",
     "stage": "第 {number} 阶段",
     "archives": "历史存档",
-    "process": "我们的流程",
+    "process": "标准化流程",
     "coc": "行为准则",
     "matrix-trademark": "Matrix 标志是 <a href=\"https://matrix.org/\">The Matrix.org Foundation</a> 的商标。使用该标志并不代表基金会的认可或与基金会存在关联。",
-    "feedback": "我们正在寻找反馈",
-    "feedback-prompt": "请在<a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">本站的 GitHub 仓库</a>中<a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">创建议题</a>。"
+    "feedback": "欢迎对本站提出意见和建议。",
+    "feedback-prompt": "请在<a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">本站的 GitHub 仓库</a>中<a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">提交议题</a>。"
   }
 }

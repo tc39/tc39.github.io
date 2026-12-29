@@ -1,11 +1,11 @@
 {
-  "title": "Специфікуючи JavaScript.",
+  "title": "Розробляємо стандарт JavaScript.",
   "navigation": {
     "label": "Головне меню",
     "TC39": {
       "title": "TC39",
-      "agenda": "Агенда зустрічей",
-      "notes": "Протоколи зустрічей"
+      "agenda": "Порядки денні засідань",
+      "notes": "Протоколи засідань"
     },
     "specs": {
       "title": "Специфікації",
@@ -13,14 +13,14 @@
       "ecma-262": "ECMA-262, ECMAScript",
       "ecma-402": "ECMA-402, API інтернаціоналізації",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, Набір специфікацій ECMAScript"
+      "ecma-414": "ECMA-414, набір специфікацій ECMAScript"
     },
     "contribute": {
-      "title": "Зробити внесок",
-      "proposals": "Зробити внесок у специфікацію",
-      "tests": "Брати участь у написанні тестів",
+      "title": "Долучитися",
+      "proposals": "Подати пропозицію",
+      "tests": "Написати тести",
       "read": "Як читати специфікацію",
-      "discourse": "Приєднуйся до обговорень"
+      "discourse": "Долучитися до обговорення"
     },
     "state-of-proposals": "Статус пропозицій",
     "skip-content": "Перейти до змісту"
@@ -32,10 +32,10 @@
     "proposals": "Пропозиції",
     "stage": "Етап {number}",
     "archives": "Архіви",
-    "process": "Процес",
+    "process": "Як ми розглядаємо пропозиції",
     "coc": "Норми поведінки",
     "matrix-trademark": "Логотип Matrix є торговельною маркою <a href=\"https://matrix.org/\">The Matrix.org Foundation</a>. Його використання не означає схвалення з боку фонду чи зв’язку з ним.",
-    "feedback": "Ми будемо вдячні за зворотній зв'язок.",
-    "feedback-prompt": "Будь ласка, <a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">відкрийте issue</a> у <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">репозиторії нашого сайту</a>."
+    "feedback": "Допоможіть нам поліпшити сайт.",
+    "feedback-prompt": "<a href=\"https://github.com/tc39/tc39.github.io/issues/new\" target=\"_blank\">Залиште відгук</a> у <a href=\"https://github.com/tc39/tc39.github.io\" target=\"_blank\">репозиторії сайту</a>."
   }
 }
