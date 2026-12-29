@@ -103,6 +103,20 @@
       order: 1;
       min-inline-size: 0;
     }
+
+    .menu-item-after {
+      order: 2;
+    }
+
+    @media (width < variables.$bp-tablet) {
+      .menu-dropdown[open]::details-content {
+        margin-block-start: 4px;
+      }
+
+      .menu:has(> .menu-item-after) .menu-dropdown[open]::details-content {
+        margin-block-end: 4px;
+      }
+    }
   }
 
   .submenu {
@@ -125,7 +139,7 @@
     (width: anchor-size(--navigation inline)) and (max-block-size: stretch) and
     (position-try-fallbacks: flip-block) {
     .submenu[popover] {
-      --submenu-width: min(18rem, anchor-size(--navigation inline));
+      --submenu-width: min(24rem, anchor-size(--navigation inline));
 
       position: fixed;
       inset: auto;
@@ -165,8 +179,8 @@
     }
 
     @media (min-width: variables.$bp-tablet) {
-      .submenu[popover] {
-        --submenu-width: min(24rem, anchor-size(--navigation inline));
+      .menu {
+        --menu-popovers: 1;
       }
     }
   }
