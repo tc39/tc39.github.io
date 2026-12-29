@@ -3,16 +3,8 @@
   "description": "本节介绍的是处于<a href=\"https://tc39.es/process-document/\">提案流程</a>中第三阶段的提案，这意味着它们即将完成。",
   "how-to-read": {
     "title": "如何查看提案列表",
-    "description": "每项提案都相关的链接。标签标记了它的类型。下面是一个表格，其中包含了标签示例及其含义。如果您需要更清晰的解释，所有标签上都有悬浮文本。",
-    "tags": {
-      "title": "标签的类型及其含义",
-      "last-presented": "上一次在 TC39 会议上被代表讨论的日期",
-      "last-presented-fake-date": "2018 年 12 月",
-      "tests": "测试覆盖",
-      "spec": "规范文本"
-    }
+    "description": "选择提案标题即可打开该提案的 GitHub 仓库。"
   },
-  "last-presented-alt": "最近一次发言的说明",
   "specification": "规范",
   "specification-alt": "阅读提案规范内容",
   "tests": "测试覆盖",

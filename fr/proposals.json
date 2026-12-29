@@ -3,17 +3,9 @@
   "description": "Cette section présente les propositions qui sont à l'étape 3 de <a href=\"https://tc39.es/process-document/\">nos processus</a>, ce qui signifie qu'elles sont presque terminées.",
   "how-to-read": {
     "title": "Comment lire la liste des propositions",
-    "description": "Chaque proposition comporte des liens vers d'autres ressources. Les balises identifient les attributs suivants. Vous trouverez ci-dessous un tableau avec des exemples de balises et leurs significations. Toutes les balises ont un texte de survol si vous avez besoin d'aide pour vous orienter.",
-    "tags": {
-      "title": "Types d'étiquettes et leur signification",
-      "last-presented": "Dernière présentation",
-      "last-presented-fake-date": "Décembre 2018",
-      "tests": "Tests disponibles",
-      "spec": "Texte de spécification"
-    }
+    "description": "Sélectionnez le titre d’une proposition pour ouvrir son dépôt sur GitHub."
   },
-  "last-presented-alt": "Notes de la dernière présentation",
-  "specification": "Specification",
+  "specification": "Spécification",
   "specification-alt": "Lire le texte de la spécification",
   "tests": "Tests",
   "tests-alt": "Correctif introduisant des tests dans le référentiel test262",
