@@ -58,5 +58,37 @@
   "proposal-array-grouping": {
     "title": "Array Grouping",
     "description": "Une proposition pour faciliter le regroupement des éléments d'un tableau."
+  },
+  "proposal-source-phase-imports": {
+    "title": "Importation de modules en phase source",
+    "description": "L'instruction <code>import source</code> permet d'importer la représentation compilée d'un module avant son instanciation."
+  },
+  "proposal-defer-import-eval": {
+    "title": "Évaluation différée des modules",
+    "description": "L'instruction <code>import defer</code> charge un module et reporte son évaluation au premier accès à l'une de ses exportations."
+  },
+  "proposal-thenable-curtailment": {
+    "title": "Limitation des effets de bord des objets « thenables »",
+    "description": "Une nouvelle opération interne permet de résoudre une promesse sans exécuter de code utilisateur de façon synchrone lors de la lecture de la propriété <code>then</code> d'un objet."
+  },
+  "proposal-await-dictionary": {
+    "title": "Attente des promesses d'un objet",
+    "description": "<code>Promise.allKeyed</code> attend la résolution des promesses d'un objet et regroupe les valeurs obtenues dans un nouvel objet sous les mêmes clés."
+  },
+  "proposal-nonextensible-applies-to-private": {
+    "title": "Champs privés des objets non extensibles",
+    "description": "Un objet non extensible ne pourrait plus recevoir de nouveaux champs privés. Cette restriction s'applique déjà aux propriétés publiques."
+  },
+  "proposal-intl-keep-trailing-zeros": {
+    "title": "Conservation des zéros finaux dans <code>Intl.NumberFormat</code> et <code>Intl.PluralRules</code>",
+    "description": "Lorsqu'un nombre est fourni sous forme de chaîne, comme <code>\"1.00\"</code>, les zéros en fin de partie décimale comptent pour le formatage et le choix de la catégorie de pluriel."
+  },
+  "proposal-regexp-buffer-boundaries": {
+    "title": "Limites de la chaîne dans les expressions régulières (<code>\\A</code>, <code>\\z</code>, <code>\\Z</code>)",
+    "description": "En mode Unicode, <code>\\A</code> et <code>\\z</code> désignent respectivement le début et la fin de la chaîne, indépendamment du mode multiligne. <code>\\Z</code> correspond à la fin de la chaîne ou à la position juste avant un éventuel saut de ligne final."
+  },
+  "proposal-error-stack-accessor": {
+    "title": "Accès à la pile d'appels en cas d'erreur",
+    "description": "La proposition normalise l'accesseur <code>Error.prototype.stack</code> qui permet de consulter la trace de la pile d'appels associée à une erreur."
   }
 }

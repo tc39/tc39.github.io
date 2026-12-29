@@ -54,5 +54,37 @@
   "proposal-array-grouping": {
     "title": "Array Grouping",
     "description": "配列の要素のグルーピングを容易に行うメソッドを追加するためのプロポーザルです。"
+  },
+  "proposal-source-phase-imports": {
+    "title": "ソースフェーズでのインポート",
+    "description": "<code>import source</code>を使うと、モジュールをインスタンス化する前に、そのコンパイル結果を表すオブジェクトをインポートできます。"
+  },
+  "proposal-defer-import-eval": {
+    "title": "モジュールの遅延評価",
+    "description": "<code>import defer</code>を使うと、モジュールをあらかじめ読み込み、エクスポートされた値が初めて参照されるまで評価を遅らせることができます。"
+  },
+  "proposal-thenable-curtailment": {
+    "title": "thenableオブジェクトの動作を制限",
+    "description": "プロミスを解決するための内部操作を追加します。この操作では、thenableオブジェクトの<code>then</code>プロパティを読み取る際にユーザーコードを同期的に実行しません。"
+  },
+  "proposal-await-dictionary": {
+    "title": "オブジェクト内のプロミスを待つ",
+    "description": "<code>Promise.allKeyed</code>を使うと、オブジェクト内のすべてのプロミスが履行されるのを待ち、それぞれの結果を元のキーに対応付けたオブジェクトを取得できます。"
+  },
+  "proposal-nonextensible-applies-to-private": {
+    "title": "拡張不可のオブジェクトとプライベートフィールド",
+    "description": "拡張不可のオブジェクトには、パブリックプロパティと同様に、プライベートフィールドも追加できなくなります。"
+  },
+  "proposal-intl-keep-trailing-zeros": {
+    "title": "<code>Intl.NumberFormat</code>と<code>Intl.PluralRules</code>で末尾のゼロを保持",
+    "description": "数値を<code>\"1.00\"</code>のような文字列で渡すと、数値の書式設定や複数形のカテゴリーの選択に、小数部の末尾のゼロが反映されます。"
+  },
+  "proposal-regexp-buffer-boundaries": {
+    "title": "正規表現の入力境界（<code>\\A</code>、<code>\\z</code>、<code>\\Z</code>）",
+    "description": "Unicodeモードの正規表現に、複数行モードの影響を受けない3つのアサーションを追加します。<code>\\A</code>は入力の先頭、<code>\\z</code>は末尾、<code>\\Z</code>は末尾または末尾の改行の直前にマッチします。"
+  },
+  "proposal-error-stack-accessor": {
+    "title": "エラーのスタックトレースの取得",
+    "description": "エラーのスタックトレースを取得できるように、<code>Error.prototype.stack</code>アクセサーを標準化します。"
   }
 }

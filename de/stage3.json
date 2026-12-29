@@ -46,5 +46,37 @@
   "proposal-resizablearraybuffer": {
     "title": "In-Place Resizable and Growable ArrayBuffers",
     "description": null
+  },
+  "proposal-source-phase-imports": {
+    "title": "Import von Modulquellen",
+    "description": "Mit <code>import source</code> lässt sich die kompilierte Form eines Moduls als Objekt importieren, bevor das Modul instanziiert wird."
+  },
+  "proposal-defer-import-eval": {
+    "title": "Verzögerte Modulauswertung",
+    "description": "Mit <code>import defer</code> wird ein Modul geladen, aber erst beim ersten Zugriff auf einen seiner Exporte ausgewertet."
+  },
+  "proposal-thenable-curtailment": {
+    "title": "Nebenwirkungen von Thenables einschränken",
+    "description": "Eine neue interne Operation löst ein Promise auf, ohne beim Lesen der Eigenschaft <code>then</code> eines Thenables synchron Anwendungscode auszuführen."
+  },
+  "proposal-await-dictionary": {
+    "title": "Auf Promises in einem Objekt warten",
+    "description": "<code>Promise.allKeyed</code> wartet auf die Promises in einem Objekt. Das Ergebnisobjekt enthält die zugehörigen Werte unter denselben Schlüsseln."
+  },
+  "proposal-nonextensible-applies-to-private": {
+    "title": "Private Felder bei nicht erweiterbaren Objekten",
+    "description": "Nicht erweiterbaren Objekten lassen sich keine öffentlichen Eigenschaften hinzufügen. Künftig soll das auch für private Felder gelten."
+  },
+  "proposal-intl-keep-trailing-zeros": {
+    "title": "Nachgestellte Nullen in <code>Intl.NumberFormat</code> und <code>Intl.PluralRules</code> beibehalten",
+    "description": "Bei Zeichenketten wie <code>\"1.00\"</code> werden die Nullen am Ende des Nachkommateils beim Formatieren der Zahl und bei der Wahl der Pluralkategorie berücksichtigt."
+  },
+  "proposal-regexp-buffer-boundaries": {
+    "title": "Eingabegrenzen in regulären Ausdrücken (<code>\\A</code>, <code>\\z</code>, <code>\\Z</code>)",
+    "description": "Im Unicode-Modus markieren <code>\\A</code> und <code>\\z</code> unabhängig vom Mehrzeilenmodus den Anfang und das Ende der Eingabe. <code>\\Z</code> steht für das Ende der Eingabe oder die Position unmittelbar vor einem abschließenden Zeilenumbruch."
+  },
+  "proposal-error-stack-accessor": {
+    "title": "Zugriff auf den Aufrufstapel bei Fehlern",
+    "description": "Der Vorschlag standardisiert Getter und Setter für <code>Error.prototype.stack</code>. Über diese Eigenschaft lässt sich die Aufrufkette bei einem Fehler auslesen."
   }
 }

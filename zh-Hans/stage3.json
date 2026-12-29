@@ -58,5 +58,37 @@
   "proposal-array-grouping": {
     "title": "Array Grouping",
     "description": "该提案使给数组分组更加容易。"
+  },
+  "proposal-source-phase-imports": {
+    "title": "源阶段导入",
+    "description": "使用 <code>import source</code>，可以在模块实例化之前导入一个表示该模块编译结果的对象。"
+  },
+  "proposal-defer-import-eval": {
+    "title": "延迟模块求值",
+    "description": "使用 <code>import defer</code>，可以预先加载模块，等到首次访问模块的导出项时再对模块求值。"
+  },
+  "proposal-thenable-curtailment": {
+    "title": "限制 thenable 对象的行为",
+    "description": "新增一种用于解决 Promise 的内部操作。读取 thenable 对象的 <code>then</code> 属性时，该操作不会同步执行用户代码。"
+  },
+  "proposal-await-dictionary": {
+    "title": "等待对象中的多个 Promise",
+    "description": "<code>Promise.allKeyed</code> 会等待对象中的所有 Promise 兑现，并将各自的兑现值按原有的键组成一个新对象。"
+  },
+  "proposal-nonextensible-applies-to-private": {
+    "title": "不可扩展对象的私有字段限制",
+    "description": "目前无法向不可扩展的对象添加公有属性。此限制也将适用于私有字段。"
+  },
+  "proposal-intl-keep-trailing-zeros": {
+    "title": "在 <code>Intl.NumberFormat</code> 和 <code>Intl.PluralRules</code> 中保留末尾的零",
+    "description": "对于 <code>\"1.00\"</code> 这样的数字字符串，格式化数值时会保留小数部分末尾的零，选择复数类别时也会考虑这些零。"
+  },
+  "proposal-regexp-buffer-boundaries": {
+    "title": "正则表达式中的输入边界断言（<code>\\A</code>、<code>\\z</code>、<code>\\Z</code>）",
+    "description": "在 Unicode 模式的正则表达式中，<code>\\A</code> 匹配输入的开头，<code>\\z</code> 匹配输入的末尾，<code>\\Z</code> 匹配输入的末尾或紧接在末尾换行符之前的位置。这些断言不受多行模式的影响。"
+  },
+  "proposal-error-stack-accessor": {
+    "title": "错误堆栈访问器",
+    "description": "将用于读取错误堆栈跟踪信息的访问器 <code>Error.prototype.stack</code> 标准化。"
   }
 }
