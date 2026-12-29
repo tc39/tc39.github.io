@@ -18,17 +18,11 @@
 }
 
 .ecma-logo-box {
-  z-index: 3;
-  flex-shrink: 2;
+  display: inline-block;
 
   img {
-    display: inline-block;
+    display: block;
     width: 120px;
-  }
-
-  @media (min-width: variables.$bp-tablet) {
-    img {
-      width: 120px;
-    }
+    height: auto;
   }
 }

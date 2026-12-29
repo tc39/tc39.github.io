@@ -2,7 +2,7 @@
   "TC39": {
     "title": "TC39",
     "desc": "Le TC39 d'Ecma International est un groupe de développeurs JavaScript, d'implémenteurs, d'universitaires et autres, qui collaborent avec la communauté pour maintenir et faire évoluer la définition de JavaScript.",
-    "ecma-logo": "Nous faisons partie de <br/> <a class=\"ecma-logo-box\" href=\"https://www.ecma-international.org/\"> <img src=\"/assets/img/ecma-logo.svg\" alt=\"Ecma International\" /> </a>"
+    "membership": "Nous faisons partie de <br/>{ecma}"
   },
   "contribute": {
     "title": "Contribuez à",

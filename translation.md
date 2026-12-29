@@ -10,7 +10,7 @@ Edit `stage3.json` in your language directory. See the [English file](en/stage3.
 
 Copy the [English directory](en/) and name the copy after the [BCP 47 language tag](https://www.unicode.org/reports/tr35/tr35.html#Canonical_Unicode_Locale_Identifiers). Use a language code without a region where possible. Rename `en.11tydata.js` to match the directory and update `lang` and `locale` in that file.
 
-Once you have created your folder, you will want to translate all text into your language. You will also want to copy this readme file and translate it, so others can help you.
+Translate the text in the JSON files. In `intro.json`, place `{ecma}` where the linked Ecma International logo belongs in the membership sentence.
 
 With that finished, add your language to the [language file](_data/languages.json) of the site. You will need a reviewer to proof read your translations, and request a review from @codehag to make sure everything looks right.
 

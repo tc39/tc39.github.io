@@ -5,7 +5,17 @@
         {{ intro["TC39"]["title"] }}
       </h2>
       <p>{{ intro["TC39"]["desc"] }}</p>
-      <p>{{ intro["TC39"]["ecma-logo"] }}</p>
+      {% capture ecma_logo %}
+      <a class="ecma-logo-box" href="https://www.ecma-international.org/">
+        <img
+          src="/assets/img/ecma-logo.svg"
+          alt="Ecma International"
+          width="379"
+          height="110"
+        />
+      </a>
+      {% endcapture %}
+      <p>{{ intro["TC39"]["membership"] | replace: "{ecma}", ecma_logo }}</p>
     </div>
     <div>
       <h2 class="section-headline">{{ intro["contribute"]["title"] }}</h2>
