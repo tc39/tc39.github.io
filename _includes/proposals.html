@@ -50,7 +50,7 @@
 <article class="featurelist__item">
   <div class="featurelist__item__intro">
     <header class="featurelist__item__header">
-      <h4 class="featurelist__item__title">
+      <h4 id="{{ proposal.id }}" class="featurelist__item__title">
         <a href="{{ proposal.url }}">
           {% if translation.title != blank %} {{ translation.title }} {% else %}
           <span lang="en">{{ proposal.name }}</span>
@@ -68,7 +68,9 @@
         {% endfor %} {% endif %} {% if proposal['has-specification'] %}
         <li class="featurelist__item__spec featurelist__item__tag">
           <a
+            id="spec-{{ proposal.id }}"
             href="https://tc39.es/{{ proposal.id }}"
+            aria-labelledby="spec-{{ proposal.id }} {{ proposal.id }}"
             title='{{ proposals["specification-alt"] }}'
           >
             {{ proposals["specification"] }}
