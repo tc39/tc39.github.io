@@ -20,6 +20,11 @@
 .ecma-logo-box {
   display: inline-block;
 
+  @media (pointer: coarse) {
+    align-content: center;
+    min-height: 44px;
+  }
+
   img {
     display: block;
     width: 120px;

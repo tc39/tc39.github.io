@@ -1,6 +1,20 @@
 @use "variables";
 
 .featurelist {
+  &__item__title a,
+  &__item__tag a,
+  &__more a {
+    display: inline-block;
+    align-content: center;
+    min-inline-size: 24px;
+    min-block-size: 24px;
+
+    @media (pointer: coarse) {
+      min-inline-size: 44px;
+      min-block-size: 44px;
+    }
+  }
+
   &__item {
     padding: 24px 0;
     font-size: 1rem;
@@ -37,11 +51,10 @@
       font-size: 0.8rem;
 
       a {
-        display: inline-block;
         padding: 1px 6px;
         line-height: 1.25;
         color: white;
-        word-break: break-all;
+        text-align: center;
         text-decoration: none;
         background-color: var(--tag-color);
         border: 1px solid var(--tag-color);
