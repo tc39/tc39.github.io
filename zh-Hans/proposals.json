@@ -9,28 +9,11 @@
   "specification-alt": "阅读提案规范内容",
   "tests": "测试覆盖",
   "tests-alt": "在 test262 GitHub 仓库中引入测试的 PR。",
-  "show-example": "示例",
   "author": "作者",
   "authors": "作者",
   "champion": "推进者",
   "champions": "推进者",
   "authors-and-champions": "作者和推进者",
   "see-more": "查看各阶段的提案",
-  "needs_translation": "需要翻译",
-  "needs_translation_url": "https://github.com/tc39/tc39.github.io/blob/main/translation.md",
-  "community_translations": "这个页面的翻译是由社区贡献的。如果你也想贡献，请阅读我们的<a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">指引</a>。",
-  "months": {
-    "1": "1 月",
-    "2": "2 月",
-    "3": "3 月",
-    "4": "4 月",
-    "5": "5 月",
-    "6": "6 月",
-    "7": "7 月",
-    "8": "8 月",
-    "9": "9 月",
-    "10": "10 月",
-    "11": "11 月",
-    "12": "12 月"
-  }
+  "community_translations": "这个页面的翻译是由社区贡献的。如果你也想贡献，请阅读我们的<a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">指引</a>。"
 }

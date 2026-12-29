@@ -5,8 +5,7 @@
     "TC39": {
       "title": "TC39",
       "agenda": "Агенда зустрічей",
-      "notes": "Протоколи зустрічей",
-      "sub-menu": "Відкрити меню «TC39»"
+      "notes": "Протоколи зустрічей"
     },
     "specs": {
       "title": "Специфікації",
@@ -14,25 +13,21 @@
       "ecma-262": "ECMA-262, ECMAScript",
       "ecma-402": "ECMA-402, Intl API",
       "ecma-404": "ECMA-404, JSON",
-      "ecma-414": "ECMA-414, ECMAScript Specification Suite",
-      "sub-menu": "Відкрити меню «Специфікації»"
+      "ecma-414": "ECMA-414, ECMAScript Specification Suite"
     },
     "contribute": {
       "title": "Зробити внесок",
       "proposals": "Зробити внесок у специфікацію",
       "tests": "Брати участь у написанні тестів",
       "read": "Як читати специфікацію",
-      "discourse": "Приєднуйся до обговорень",
-      "sub-menu": "Відкрити меню «Зробити внесок»"
+      "discourse": "Приєднуйся до обговорень"
     },
     "state-of-proposals": "Статус пропозицій",
-    "skip-content": "Перейти до змісту",
-    "open": "Відкрити меню"
+    "skip-content": "Перейти до змісту"
   },
   "footer": {
     "label": "Інформація про сайт",
     "connect": "Контакти",
-    "contribute": "Взяти участь",
     "standards": "Стандарти",
     "proposals": "Пропозиції",
     "archives": "Архіви",

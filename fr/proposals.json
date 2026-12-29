@@ -9,28 +9,11 @@
   "specification-alt": "Lire le texte de la spécification",
   "tests": "Tests",
   "tests-alt": "Correctif introduisant des tests dans le référentiel test262",
-  "show-example": "Afficher l'exemple",
   "author": "Auteur",
   "authors": "Auteurs",
   "champion": "Champion",
   "champions": "Champions",
   "authors-and-champions": "Auteurs et champions",
   "see-more": "Voir les propositions à toutes les étapes",
-  "needs_translation": "Besoin de traduction",
-  "needs_translation_url": "https://github.com/tc39/tc39.github.io/blob/main/translation.md",
-  "community_translations": "Cette page est traduite par la communauté. Si vous souhaitez contribuer, lisez nos <a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">directives</a>.",
-  "months": {
-    "1": "Janvier",
-    "2": "Février",
-    "3": "Mars",
-    "4": "Avril",
-    "5": "Mai",
-    "6": "Juin",
-    "7": "Juillet",
-    "8": "Août",
-    "9": "Septembre",
-    "10": "Octobre",
-    "11": "Novembre",
-    "12": "Décembre"
-  }
+  "community_translations": "Cette page est traduite par la communauté. Si vous souhaitez contribuer, lisez nos <a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">directives</a>."
 }

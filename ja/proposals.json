@@ -9,28 +9,11 @@
   "specification-alt": "仕様文を読む",
   "tests": "テスト",
   "tests-alt": "test262のリポジトリにテストを追加するパッチ",
-  "show-example": "例を表示する",
   "author": "提出者",
   "authors": "提出者",
   "champion": "支持者",
   "champions": "支持者",
   "authors-and-champions": "提出者、及び支持者",
   "see-more": "全ステージのプロポーザルを見る",
-  "needs_translation": "翻訳が必要",
-  "needs_translation_url": "https://github.com/tc39/tc39.github.io/blob/main/translation.md",
-  "community_translations": "このページはコミュニティによって翻訳されています。貢献したい場合は、<a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">ガイドライン</a>をお読みください。",
-  "months": {
-    "1": "1月",
-    "2": "2月",
-    "3": "3月",
-    "4": "4月",
-    "5": "5月",
-    "6": "6月",
-    "7": "7月",
-    "8": "8月",
-    "9": "9月",
-    "10": "10月",
-    "11": "11月",
-    "12": "12月"
-  }
+  "community_translations": "このページはコミュニティによって翻訳されています。貢献したい場合は、<a href=\"https://github.com/tc39/tc39.github.io/blob/main/translation.md\">ガイドライン</a>をお読みください。"
 }
