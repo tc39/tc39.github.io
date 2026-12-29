@@ -1,8 +1,6 @@
 @use "variables";
 
 .page-menu {
-  position: relative;
-  z-index: 2;
   width: 100%;
   anchor-name: --navigation;
   font-size: 1rem;
@@ -14,7 +12,7 @@
     display: flex;
     flex-wrap: wrap;
     gap: 4px 8px;
-    align-items: center;
+    align-items: flex-start;
     padding: 8px 0;
     margin: 0;
     list-style: none;
@@ -77,6 +75,7 @@
   }
 
   .menu-dropdown[open] > .menu-toggle {
+    margin-bottom: 8px;
     color: variables.$color-interaction-text;
     background: variables.$color-interaction-bg;
 
@@ -87,14 +86,10 @@
   }
 
   .submenu {
-    position: absolute;
-    inset-inline: 0;
-    top: calc(100% + 8px);
     max-height: min(70vh, 32rem);
     padding: 6px;
     margin: 0;
     overflow: auto;
-    overscroll-behavior: contain;
     list-style: none;
     background: variables.$color-submenu-bg;
     border: 1px solid variables.$color-spacer;
@@ -122,6 +117,7 @@
       max-block-size: stretch;
       position-anchor: auto;
       position-try-fallbacks: flip-block;
+      overscroll-behavior: contain;
     }
 
     .menu-item-language .submenu[popover] {

@@ -34,9 +34,10 @@ for (const menu of document.querySelectorAll(".menu-dropdown")) {
         summary.focus();
       }
     });
-    menu.addEventListener("focusout", (event) => {
-      if (event.relatedTarget && !menu.contains(event.relatedTarget)) {
+    document.addEventListener("keyup", (event) => {
+      if (event.key === "Tab" && menu.open && !menu.contains(event.target)) {
         menu.open = false;
+        event.target.scrollIntoView({ block: "nearest" });
       }
     });
     document.addEventListener("click", (event) => {
