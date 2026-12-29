@@ -1,17 +1,3 @@
-// Colors
-$color-tc39: #f90;
-$color-tc39-dark: #a86600;
-$color-primary: #017e78;
-$color-link: #017e78;
-$color-text: #000;
-$color-nav: #444;
-$color-spacer: #eee;
-$color-submenu-bg: white;
-$color-bg: #fafafa;
-$color-interaction-bg: #eee;
-$color-interaction-text: #01756f;
-$color-dim-gray: #696969;
-
 // Font weights
 $font-weight-regular: 400;
 $font-weight-semi-bold: 600;
@@ -24,7 +10,30 @@ $spacing-paragraph: 40px;
 $bp-tablet: 57.5em;
 $bp-desktop: 1200px;
 
-// Tags
-$tag-tests: #017e78;
-$tag-spec: #9e6000;
-$tag-translation: #8234a6;
+:root {
+  color-scheme: light dark;
+
+  --color-bg: #fafafa;
+  --color-surface: #fff;
+  --color-text: #000;
+  --color-secondary: #696969;
+  --color-nav: #444;
+  --color-link: #017e78;
+  --color-spacer: #eee;
+  --color-interaction-bg: #eee;
+  --color-interaction-text: #01756f;
+  --color-spec: #9e6000;
+
+  @media (prefers-color-scheme: dark) {
+    --color-bg: #13191b;
+    --color-surface: #1e282b;
+    --color-text: #eef3f2;
+    --color-secondary: #b2c0bf;
+    --color-nav: #d7e0df;
+    --color-link: #74ded2;
+    --color-spacer: #354346;
+    --color-interaction-bg: #283e3d;
+    --color-interaction-text: #a4f2e8;
+    --color-spec: #ffc36d;
+  }
+}

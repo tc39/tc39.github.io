@@ -5,7 +5,7 @@
   anchor-name: --navigation;
   font-size: 1rem;
   line-height: 1.4;
-  border-block: 1px solid variables.$color-spacer;
+  border-block: 1px solid var(--color-spacer);
 
   .menu {
     display: flex;
@@ -30,7 +30,7 @@
     min-block-size: 44px;
     padding: 10px 12px;
     font-weight: variables.$font-weight-semi-bold;
-    color: variables.$color-nav;
+    color: var(--color-nav);
     text-align: start;
     overflow-wrap: anywhere;
     text-decoration: none;
@@ -39,16 +39,16 @@
     border-radius: 4px;
 
     &:focus-visible {
-      color: variables.$color-primary;
-      outline-color: variables.$color-primary;
+      color: var(--color-link);
+      outline-color: var(--color-link);
       outline-offset: 2px;
     }
 
     &[aria-current="page"] {
-      color: variables.$color-interaction-text;
+      color: var(--color-interaction-text);
       text-decoration: underline 2px;
       text-underline-offset: 0.2em;
-      background: variables.$color-interaction-bg;
+      background: var(--color-interaction-bg);
     }
   }
 
@@ -78,8 +78,8 @@
 
   .menu-dropdown[open] > .menu-toggle {
     margin-block-end: 8px;
-    color: variables.$color-interaction-text;
-    background: variables.$color-interaction-bg;
+    color: var(--color-interaction-text);
+    background: var(--color-interaction-bg);
 
     &::after {
       margin-block-start: 3px;
@@ -93,8 +93,8 @@
     margin: 0;
     overflow: auto;
     list-style: none;
-    background: variables.$color-submenu-bg;
-    border: 1px solid variables.$color-spacer;
+    background: var(--color-surface);
+    border: 1px solid var(--color-spacer);
     border-radius: 6px;
     box-shadow: 0 8px 20px rgb(0 0 0 / 8%);
   }
@@ -133,8 +133,8 @@
     }
 
     .menu-item:has(> :popover-open) > .menu-toggle {
-      color: variables.$color-interaction-text;
-      background: variables.$color-interaction-bg;
+      color: var(--color-interaction-text);
+      background: var(--color-interaction-bg);
 
       &::after {
         margin-block-start: 3px;
@@ -151,8 +151,8 @@
 
   @media (hover: hover) and (pointer: fine) {
     .menu-link:hover {
-      color: variables.$color-interaction-text;
-      background: variables.$color-interaction-bg;
+      color: var(--color-interaction-text);
+      background: var(--color-interaction-bg);
     }
   }
 
