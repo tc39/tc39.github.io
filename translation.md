@@ -16,7 +16,9 @@ Copy the [English directory](en/) and name the copy after the [BCP 47 language t
 
 Translate the text in the JSON files. In `intro.json`, place `{ecma}` where the linked Ecma International logo belongs in the membership sentence.
 
-Add the language name, tag, and site path to the [language list](_data/languages.json). Use the same tag for `id` and `lang`. Ask a reviewer to proofread your translation and request a review from @codehag.
+Add the tag you used for `lang` and the language's display name to the [language list](_data/languages.js). For example, the German entry is `language("de", "Deutsch")`.
+
+Ask a reviewer to proofread your translation and request a review from @codehag.
 
 ## Active reviewers
 
