@@ -31,12 +31,6 @@
       flex-direction: column;
       gap: 8px;
       margin-block-end: 8px;
-
-      @media (min-width: variables.$bp-tablet) {
-        flex-flow: row wrap;
-        column-gap: 24px;
-        align-items: baseline;
-      }
     }
 
     &__tags {
@@ -78,10 +72,6 @@
       min-width: 0;
       margin: 0;
       font-size: 1.25rem;
-
-      @media (min-width: variables.$bp-tablet) {
-        flex: 1 1 24ch;
-      }
     }
 
     &__translation {
@@ -142,10 +132,6 @@
         gap: 4px 8px;
         align-items: center;
       }
-
-      @media (min-width: variables.$bp-tablet) {
-        padding-inline-start: 2em;
-      }
     }
   }
 
@@ -158,6 +144,22 @@
   &__more {
     padding-top: 24px;
     text-align: start;
+  }
+
+  @container proposals (inline-size >= 52.5rem) {
+    &__item__header {
+      flex-flow: row wrap;
+      column-gap: 24px;
+      align-items: baseline;
+    }
+
+    &__item__title {
+      flex: 1 1 24ch;
+    }
+
+    &__legend__tags {
+      padding-inline-start: 2em;
+    }
   }
 }
 
