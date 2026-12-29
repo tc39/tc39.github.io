@@ -1,0 +1,32 @@
+---
+pagination:
+  data: redirects
+  size: 1
+  alias: redirect
+permalink: "tc39-notes/{{ redirect.path }}"
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{{ redirect.title | escape }}</title>
+    <link
+      rel="canonical"
+      href="{{ redirect.url | escape }}"
+    />
+    <meta
+      http-equiv="refresh"
+      content="0;URL={{ redirect.url | escape }}"
+    />
+  </head>
+  <body>
+    <main>
+      <h1>{{ redirect.title | escape }}</h1>
+      <a
+        href="{{ redirect.url | escape }}"
+        >View on GitHub</a
+      >
+    </main>
+  </body>
+</html>
