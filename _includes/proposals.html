@@ -54,26 +54,28 @@
             {% for url in proposal.tests %}
             <li class="featurelist__item__tests">
               <a
-                class="featurelist__item__tag"
                 id="test-{{ proposal.id }}-{{ forloop.index }}"
                 href="{{ url }}"
                 aria-labelledby="test-{{ proposal.id }}-{{ forloop.index }} {{ proposal.id }}"
                 title='{{ proposals["tests-alt"] }}'
               >
-                {{ proposals["tests"] }}{% if proposal.tests.size > 1 %} {{
-                forloop.index }}{% endif %}
+                <span class="featurelist__item__tag">
+                  {{ proposals["tests"] }}{% if proposal.tests.size > 1 %} {{
+                  forloop.index }}{% endif %}
+                </span>
               </a>
             </li>
             {% endfor %} {% if proposal['has-specification'] %}
             <li class="featurelist__item__spec">
               <a
-                class="featurelist__item__tag"
                 id="spec-{{ proposal.id }}"
                 href="https://tc39.es/{{ proposal.id }}"
                 aria-labelledby="spec-{{ proposal.id }} {{ proposal.id }}"
                 title='{{ proposals["specification-alt"] }}'
               >
-                {{ proposals["specification"] }}
+                <span class="featurelist__item__tag">
+                  {{ proposals["specification"] }}
+                </span>
               </a>
             </li>
             {% endif %}
