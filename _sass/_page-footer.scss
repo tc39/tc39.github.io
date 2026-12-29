@@ -3,11 +3,11 @@
 .page-footer {
   padding-block-end: 32px;
   font-size: 0.875rem;
-  color: variables.$color-dim-gray;
+  color: var(--color-secondary);
 
   .grid-container {
     padding-block: 32px;
-    border-block-start: 1px solid variables.$color-spacer;
+    border-block-start: 1px solid var(--color-spacer);
   }
 
   .footer-links {
@@ -27,7 +27,7 @@
     margin-block: 0 12px;
     font-size: 1rem;
     font-weight: variables.$font-weight-semi-bold;
-    color: variables.$color-text;
+    color: var(--color-text);
   }
 
   ul {

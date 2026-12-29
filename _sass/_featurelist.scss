@@ -24,7 +24,7 @@
   &__item {
     padding-block: 24px;
     font-size: 1rem;
-    border-block-start: 1px solid variables.$color-spacer;
+    border-block-start: 1px solid var(--color-spacer);
 
     &__header {
       display: flex;
@@ -48,7 +48,7 @@
       padding: 1px 0.75em;
       font-size: 0.8rem;
       line-height: 1.5;
-      color: white;
+      color: var(--color-surface);
       text-align: center;
       text-decoration: none;
       background-color: var(--tag-color);
@@ -78,16 +78,12 @@
       font-size: 1.25rem;
     }
 
-    &__translation {
-      --tag-color: #{variables.$tag-translation};
-    }
-
     &__tests {
-      --tag-color: #{variables.$tag-tests};
+      --tag-color: var(--color-link);
     }
 
     &__spec {
-      --tag-color: #{variables.$tag-spec};
+      --tag-color: var(--color-spec);
     }
 
     &__desc {
@@ -103,7 +99,7 @@
       margin: 0;
       font-size: 0.875rem;
       font-weight: variables.$font-weight-regular;
-      color: variables.$color-dim-gray;
+      color: var(--color-secondary);
     }
   }
 

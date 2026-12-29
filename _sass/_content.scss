@@ -6,7 +6,7 @@
 
   :is(h1, h2, h3, h4, h5, h6) {
     font-weight: variables.$font-weight-semi-bold;
-    color: variables.$color-text;
+    color: var(--color-text);
   }
 
   h3 {
@@ -38,7 +38,7 @@
   .proposals-overview {
     padding-block-start: 40px;
     container: proposals / inline-size;
-    border-block-start: 1px solid variables.$color-spacer;
+    border-block-start: 1px solid var(--color-spacer);
   }
 
   @media (min-width: variables.$bp-tablet) {
@@ -48,7 +48,7 @@
 
 a {
   font-weight: variables.$font-weight-semi-bold;
-  color: variables.$color-link;
+  color: var(--color-link);
 }
 
 .text-end {
