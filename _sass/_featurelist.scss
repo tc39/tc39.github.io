@@ -143,6 +143,10 @@
       inline-size: fit-content;
       min-block-size: 44px;
       padding-block: 10px;
+
+      strong {
+        font-weight: variables.$font-weight-semi-bold;
+      }
     }
 
     p {
