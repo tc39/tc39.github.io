@@ -37,7 +37,11 @@ for (const menu of document.querySelectorAll(".menu-dropdown")) {
     });
     menu.addEventListener("toggle", () => {
       if (menu.open) {
-        menu.scrollIntoView({ block: "nearest" });
+        const { top } = summary.getBoundingClientRect();
+        const { bottom } = panel.getBoundingClientRect();
+        window.scrollBy({
+          top: Math.min(top, Math.max(0, bottom - window.innerHeight)),
+        });
       }
     });
     document.addEventListener("keyup", (event) => {
