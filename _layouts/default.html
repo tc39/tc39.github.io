@@ -35,14 +35,8 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="{{ '/assets/css/normalize.css' | url }}" />
-    <link
-      rel="stylesheet"
-      href="{{ '/assets/css/style.css?v=' | append: site.github.build_revision | url }}"
-    />
-    <script
-      defer
-      src="{{ '/assets/js/main.js?v=' | append: site.github.build_revision | url }}"
-    ></script>
+    <link rel="stylesheet" href="{{ assets.style | url }}" />
+    <script defer src="{{ assets.script | url }}"></script>
   </head>
   <body>
     <a href="#content" class="skip-menu">
