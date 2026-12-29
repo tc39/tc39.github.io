@@ -22,9 +22,9 @@
   }
 
   &__item {
-    padding: 24px 0;
+    padding-block: 24px;
     font-size: 1rem;
-    border-top: 1px solid variables.$color-spacer;
+    border-block-start: 1px solid variables.$color-spacer;
 
     &__header {
       display: flex;
@@ -69,7 +69,7 @@
     }
 
     &__title {
-      min-width: 0;
+      min-inline-size: 0;
       margin: 0;
       font-size: 1.25rem;
     }
@@ -88,14 +88,14 @@
 
     &__desc {
       display: block;
-      max-width: 75ch;
+      max-inline-size: 75ch;
       padding: 0;
-      margin: 12px 0 0;
+      margin-block: 12px 0;
       text-wrap: pretty;
     }
 
     &__author {
-      padding-top: 0;
+      padding-block-start: 0;
       margin: 0;
       font-size: 0.875rem;
       font-weight: variables.$font-weight-regular;
@@ -105,17 +105,17 @@
 
   &__legend {
     display: block;
-    margin-bottom: 24px;
+    margin-block-end: 24px;
     font-size: 0.875rem;
 
     summary {
-      width: fit-content;
-      min-height: 44px;
-      padding: 10px 0;
+      inline-size: fit-content;
+      min-block-size: 44px;
+      padding-block: 10px;
     }
 
     p {
-      margin-top: 1em;
+      margin-block-start: 1em;
     }
 
     &__tags {
@@ -123,7 +123,7 @@
       flex-direction: column;
       gap: 8px;
       padding: 0;
-      margin: 12px 0 0;
+      margin-block: 12px 0;
       list-style: none;
 
       li {
@@ -137,12 +137,12 @@
 
   & > &__desc {
     display: block;
-    max-width: 75ch;
-    margin: 0 0 8px;
+    max-inline-size: 75ch;
+    margin-block: 0 8px;
   }
 
   &__more {
-    padding-top: 24px;
+    padding-block-start: 24px;
     text-align: start;
   }
 
