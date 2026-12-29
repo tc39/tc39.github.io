@@ -25,15 +25,15 @@ $bp-desktop: 1200px;
   --color-spec: #9e6000;
 
   @media (prefers-color-scheme: dark) {
-    --color-bg: #13191b;
-    --color-surface: #1e282b;
-    --color-text: #eef3f2;
-    --color-secondary: #b2c0bf;
-    --color-nav: #d7e0df;
-    --color-link: #74ded2;
-    --color-spacer: #354346;
-    --color-interaction-bg: #283e3d;
-    --color-interaction-text: #a4f2e8;
+    --color-bg: #050505;
+    --color-surface: #151515;
+    --color-text: #fff;
+    --color-secondary: #ababab;
+    --color-nav: #ddd;
+    --color-link: #e6e6e6;
+    --color-spacer: #333;
+    --color-interaction-bg: #2a2a2a;
+    --color-interaction-text: #fff;
     --color-spec: #ffc36d;
   }
 }
