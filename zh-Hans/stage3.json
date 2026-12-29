@@ -1,7 +1,7 @@
 {
   "proposal-regexp-legacy-features": {
     "title": "JavaScript 中的历史 RegExp 特性",
-    "description": "该提案规范了 JavaScript 中已废弃的 RegExp 特性，即构造函数的静态属性以及 RegExp.prototype.compile 方法。"
+    "description": "该提案规范了 JavaScript 中已废弃的 RegExp 特性，即构造函数的静态属性以及 <code>RegExp.prototype.compile</code> 方法。"
   },
   "proposal-hashbang": {
     "title": "Hashbang 语法",
