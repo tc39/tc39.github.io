@@ -12,11 +12,11 @@ Open a pull request and ask a reviewer to check your translation.
 
 ## Adding support for a new language
 
-Copy the [English directory](en/) and name the copy after the [BCP 47 language tag](https://www.unicode.org/reports/tr35/tr35.html#Canonical_Unicode_Locale_Identifiers). Use a language code without a region where possible. Rename `en.11tydata.js` to match the directory and update `lang` and `locale` in that file.
+Copy the [English directory](en/) and name the copy after the [BCP 47 language tag](https://www.unicode.org/reports/tr35/tr35.html#Canonical_Unicode_Locale_Identifiers). Use a language code without a region where possible. Rename `en.11tydata.js` to match the directory and set `lang` to the language tag.
 
 Translate the text in the JSON files. In `intro.json`, place `{ecma}` where the linked Ecma International logo belongs in the membership sentence.
 
-With that finished, add your language to the [language file](_data/languages.json) of the site. You will need a reviewer to proof read your translations, and request a review from @codehag to make sure everything looks right.
+Add the language name, tag, and site path to the [language list](_data/languages.json). Use the same tag for `id` and `lang`. Ask a reviewer to proofread your translation and request a review from @codehag.
 
 ## Active reviewers
 

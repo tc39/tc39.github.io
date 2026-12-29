@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang='{{ locale | default: "en-US" }}'>
+<html lang="{{ lang }}">
   <head>
     <meta charset="UTF-8" />
     <meta
@@ -9,10 +9,15 @@
     <meta name="text-scale" content="scale" />
     <meta name="theme-color" content="#157878" />
     <title>TC39 - {{ site["title"] }}</title>
-    <link rel="alternate" hreflang="de" href="https://tc39.es/de/" />
-    <link rel="alternate" hreflang="ja" href="https://tc39.es/ja/" />
-    <link rel="alternate" hreflang="ru" href="https://tc39.es/ru/" />
-    <link rel="alternate" hreflang="zh-Hans" href="https://tc39.es/zh-Hans/" />
+    {% assign current_language = languages | find: "id", lang %}
+    <link rel="canonical" href="https://tc39.es{{ current_language.url }}" />
+    {% for language in languages %}
+    <link
+      rel="alternate"
+      hreflang="{{ language.id }}"
+      href="https://tc39.es{{ language.url }}"
+    />
+    {% endfor %}
     <link rel="alternate" hreflang="x-default" href="https://tc39.es/" />
     <link rel="icon" type="image/x-icon" href="/favicon.ico" />
     <link rel="icon" type="image/png" href="/favicon-32x32.png" sizes="32x32" />

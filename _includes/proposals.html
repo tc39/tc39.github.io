@@ -5,7 +5,8 @@
   <div class="featurelist">
     <h3>{{ proposals["title"] }}</h3>
     <p class="featurelist__desc">{{ proposals["description"] }}</p>
-    {% if site.active_lang != site.default_lang %}
+    {% if lang != site.default_lang and proposals.community_translations !=
+    blank %}
     <p>{{ proposals.community_translations }}</p>
     {% endif %}
     <details class="featurelist__legend">

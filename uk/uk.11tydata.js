@@ -6,7 +6,6 @@ import stage3 from "./stage3.json" with { type: "json" };
 export default {
   intro,
   lang: "uk",
-  locale: "uk",
   proposals,
   site,
   stage3,
