@@ -4,12 +4,7 @@
   padding: 40px 0 32px;
   font-size: 1rem;
 
-  h1,
-  h2,
-  h3,
-  h4,
-  h5,
-  h6 {
+  :is(h1, h2, h3, h4, h5, h6) {
     font-weight: variables.$font-weight-semi-bold;
     color: variables.$color-text;
   }
@@ -23,12 +18,11 @@
     margin: 0 0 16px;
     font-size: 1.75rem;
     font-weight: variables.$font-weight-semi-bold;
-    line-height: 1.3;
-    text-wrap: balance;
   }
 
   p {
     margin: 0 0 24px;
+    text-wrap: pretty;
   }
 
   .intro {

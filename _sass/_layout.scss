@@ -30,13 +30,16 @@ body {
   margin: 0 auto;
 }
 
+:where(h1, h2, h3, h4, h5, h6) {
+  line-height: 1.5;
+  text-wrap: balance;
+}
+
 .page-title {
   min-width: 0;
   margin: 0;
   font-size: 1.75rem;
   font-weight: variables.$font-weight-semi-bold;
-  line-height: 1.25;
-  text-wrap: balance;
 }
 
 @media (min-width: variables.$bp-tablet) {
