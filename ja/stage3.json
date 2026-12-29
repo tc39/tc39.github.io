@@ -1,55 +1,55 @@
 {
   "proposal-regexp-legacy-features": {
-    "title": "JavaScriptの従来の正規表現機能",
-    "description": "JavaScriptの正規表現に関する非推奨機能の仕様案です。<code>RegExp.$1</code>などの静的プロパティと、<code>RegExp.prototype.compile</code>メソッドが対象です。"
+    "title": "正規表現の非推奨機能",
+    "description": "既存のWebサイトとの互換性を保つため、<code>RegExp.$1</code>などの静的プロパティと<code>RegExp.prototype.compile</code>メソッドの動作をJavaScriptの仕様に定めます。"
   },
   "proposal-hashbang": {
     "title": "ハッシュバン構文",
-    "description": "このプロポーザルは、シェバン/ハッシュバンに対応しているいくつかのCLI JSのホストでデファクトとなっている使用方法と合わせるものです。それらのホストは現在、JSエンジンにソーステキストを渡す前にそれらを有効なものにするためにハッシュバンを取り除いています。これはそれがどのように行われるかを統一、また標準化します。"
+    "description": "一部のコマンドライン環境では、スクリプトの1行目が<code>#!</code>で始まる場合、その行を取り除いてからJavaScriptエンジンに渡しています。この行（シェバン）をエンジンがコメントとして扱えるようにします。"
   },
   "proposal-atomics-wait-async": {
     "title": "<code>Atomics.waitAsync</code>",
-    "description": "主にブロッキングが許されないエージェントで使用するための\"<code>Atomics.wait</code>の非同期版\"をECMAScriptに追加するためのプロポーザルです。"
+    "description": "<code>Atomics.wait</code>の非同期版です。現在のスレッドをブロックせずに、別のスレッドからの通知を待てます。"
   },
   "proposal-relative-indexing-method": {
     "title": "<code>.at()</code>",
-    "description": "すべての基本的なインデックス可能なクラス(<code>Array</code>, <code>String</code>, <code>TypedArray</code>)に、<code>.at()</code>メソッドを追加するプロポーザルです。"
+    "description": "<code>Array</code>、<code>String</code>、<code>TypedArray</code>に<code>.at()</code>メソッドを追加します。負のインデックスを渡すと、末尾から数えた位置の要素を取得できます。"
   },
   "proposal-import-assertions": {
     "title": "インポートアサーション",
-    "description": "ES Modulesをアサーション付きでインポートする構文のためのプロポーザルです。"
+    "description": "ESモジュールのインポート時に、モジュールが満たすべき条件を指定できます。"
   },
   "proposal-json-modules": {
     "title": "JSONモジュール",
-    "description": "JSONファイルをモジュールとしてインポートするためのプロポーザルです。"
+    "description": "JSONファイルをモジュールとしてインポートできます。"
   },
   "proposal-private-fields-in-in": {
-    "title": "<code>in</code>演算子によるブランドチェック",
-    "description": "例外なしにブランドチェックを実現するためのプロポーザルです。"
+    "title": "<code>in</code>演算子でプライベートフィールドの有無を確認",
+    "description": "オブジェクトに特定のプライベートフィールドがあるかどうかを、例外処理を使わずに確認できます。"
   },
   "proposal-class-static-block": {
     "title": "クラスの静的初期化ブロック",
-    "description": "クラスの静的初期化ブロックは、クラス定義の評価中に追加の静的初期化を実行する仕組みを提供します。これは、静的解析ツールに役立つ情報を提供し、デコレーターのための妥当なターゲットであるため、パブリックフィールドの置き換えを意図したものではありません。むしろ、これは既存のユースケースを補強し、このプロポーザルで現在処理されていない新しいユースケースを実現できるようにすることを目的としています。"
+    "description": "クラスの定義時に実行する初期化処理を<code>static</code>ブロックに書けます。複数の静的フィールドをまとめて初期化したいときなどに便利です。"
   },
   "proposal-error-cause": {
-    "title": "エラーの原因",
-    "description": "エラーは、実行時の異常を表現するために作られます。予期しない動作の診断を容易にするためは、エラーメッセージやエラーインスタンスのプロパティなど、その時点で何が起こったかを明らかにする状況情報をエラーに追加する必要があります。エラーが内部の深いメソッドからスローされた場合、スローされたエラーは、適切な例外設計パターンなしに簡単に処理できるとは限りません。このプロポーザルは原因を伝達するための便利な手段を導入します。"
+    "title": "エラーの原因を記録",
+    "description": "エラーを捕捉して別のエラーを投げるときに、元のエラーを<code>cause</code>プロパティに残せます。呼び出し元では、新しいエラーメッセージと元のエラーの両方を確認できます。"
   },
   "proposal-temporal": {
     "title": "Temporal",
-    "description": "ECMAScriptでは、Dateが長年の悩みの種でした。そこで提案されたのがTemporalであり、これは(Mathのような)トップレベルの名前空間として振る舞い、ECMAScriptに日付と時刻を扱う最新のAPIをもたらすグローバルオブジェクトです。動機の詳しい説明については、プロポーザルのREADMEをご覧ください。"
+    "description": "<code>Temporal</code>は、日付や時刻、タイムゾーンを扱うためのAPIをまとめたグローバルオブジェクトです。従来の<code>Date</code>が抱える課題や提案の背景は、リポジトリのREADMEで紹介しています。"
   },
   "proposal-accessible-object-hasownproperty": {
-    "title": "<code>Object.prototype.hasOwnProperty()</code>に代わる簡潔な書き方",
-    "description": "よりObject.prototype.hasOwnProperty()を利用しやすくするためのObject.hasOwn()のプロポーザルです。"
+    "title": "<code>Object.hasOwn()</code>でオブジェクト自身のプロパティを確認",
+    "description": "<code>Object.hasOwn()</code>を使うと、指定したプロパティがオブジェクト自身のものかどうかを、<code>Object.prototype.hasOwnProperty()</code>よりも簡潔に判定できます。"
   },
   "proposal-resizablearraybuffer": {
     "title": "<code>ArrayBuffer</code>のサイズ変更と<code>SharedArrayBuffer</code>の拡張",
-    "description": "ArrayBufferは、バイナリデータをインメモリで処理できるようにし、大きな成功を収めました。このプロポーザルは、ArrayBufferコンストラクタを拡張することで、バッファのインプレースの拡張と縮小が可能な最大長を新たに受け取れるようにします。同様に、SharedArrayBufferは、インプレースの拡張が可能な最大長を新たに受け取れるように拡張されています。transferメソッドは、ArrayBufferをデタッチし、ゼロコピーによる移動を行い、リサイズ可能なArrayBufferインスタンスをArrayBufferインスタンスとして「固定」するための標準的な方法としてもここで再導入されています。"
+    "description": "作成時に最大サイズを指定しておくと、<code>ArrayBuffer</code>を作り直さずに拡張・縮小できます。<code>SharedArrayBuffer</code>は指定した上限まで拡張できます。"
   },
   "proposal-array-find-from-last": {
     "title": "<code>Array.prototype.findLast</code>と<code>Array.prototype.findLastIndex</code>",
-    "description": "与えられた要素、もしくは添字を配列の末尾から検索するメソッドを追加するためのプロポーザルです。"
+    "description": "<code>findLast</code>は配列の末尾から順に調べ、最初に条件を満たした要素を返します。<code>findLastIndex</code>はその要素のインデックスを返します。"
   },
   "proposal-shadowrealm": {
     "title": "<code>ShadowRealm</code>による独立したグローバル環境",
@@ -57,38 +57,38 @@
   },
   "proposal-array-grouping": {
     "title": "配列要素のグループ化",
-    "description": "配列の要素のグルーピングを容易に行うメソッドを追加するためのプロポーザルです。"
+    "description": "配列の各要素を、コールバック関数が返す値ごとにグループ分けできます。"
   },
   "proposal-source-phase-imports": {
-    "title": "ソースフェーズでのインポート",
-    "description": "<code>import source</code>を使うと、モジュールをインスタンス化する前に、そのコンパイル結果を表すオブジェクトをインポートできます。"
+    "title": "モジュールのコンパイル結果をインポート",
+    "description": "<code>import source</code>を使うと、モジュールをインスタンス化する前に、コンパイル結果をオブジェクトとして取得できます。"
   },
   "proposal-defer-import-eval": {
     "title": "モジュールの遅延評価",
-    "description": "<code>import defer</code>を使うと、モジュールをあらかじめ読み込み、エクスポートされた値が初めて参照されるまで評価を遅らせることができます。"
+    "description": "<code>import defer</code>でモジュールを先に読み込み、エクスポートされた値を初めて参照するまで評価を遅らせます。"
   },
   "proposal-thenable-curtailment": {
-    "title": "thenableオブジェクトの動作を制限",
-    "description": "プロミスを解決するための内部操作を追加します。この操作では、thenableオブジェクトの<code>then</code>プロパティを読み取る際にユーザーコードを同期的に実行しません。"
+    "title": "thenableの副作用を抑える",
+    "description": "プロミスの解決時に<code>then</code>を読み取ると、ゲッターなどがその場で実行されることがあります。こうした場合に解決処理をマイクロタスクに回す仕組みを導入します。"
   },
   "proposal-await-dictionary": {
-    "title": "オブジェクト内のプロミスを待つ",
-    "description": "<code>Promise.allKeyed</code>を使うと、オブジェクト内のすべてのプロミスが履行されるのを待ち、それぞれの結果を元のキーに対応付けたオブジェクトを取得できます。"
+    "title": "プロミスの結果をキーごとに受け取る",
+    "description": "<code>Promise.allKeyed</code>は、オブジェクト内のすべてのプロミスが履行されると、その結果を元と同じキーで新しいオブジェクトにまとめます。"
   },
   "proposal-nonextensible-applies-to-private": {
-    "title": "拡張不可のオブジェクトとプライベートフィールド",
-    "description": "拡張不可のオブジェクトには、パブリックプロパティと同様に、プライベートフィールドも追加できなくなります。"
+    "title": "プライベートフィールドの追加を制限",
+    "description": "<code>Object.preventExtensions()</code>などで拡張を禁止したオブジェクトには、通常のプロパティと同様にプライベートフィールドも追加できなくなります。"
   },
   "proposal-intl-keep-trailing-zeros": {
     "title": "<code>Intl.NumberFormat</code>と<code>Intl.PluralRules</code>で末尾のゼロを保持",
-    "description": "数値を<code>\"1.00\"</code>のような文字列で渡すと、数値の書式設定や複数形のカテゴリーの選択に、小数部の末尾のゼロが反映されます。"
+    "description": "<code>\"1.00\"</code>のように数値を文字列で渡すと、小数部の末尾のゼロを残したまま表示できます。複数形のカテゴリーを選ぶ際にも、このゼロを考慮します。"
   },
   "proposal-regexp-buffer-boundaries": {
-    "title": "正規表現の入力境界（<code>\\A</code>、<code>\\z</code>、<code>\\Z</code>）",
-    "description": "Unicodeモードの正規表現に、複数行モードの影響を受けない3つのアサーションを追加します。<code>\\A</code>は入力の先頭、<code>\\z</code>は末尾、<code>\\Z</code>は末尾または末尾の改行の直前にマッチします。"
+    "title": "正規表現で文字列の先頭と末尾を指定（<code>\\A</code>、<code>\\z</code>、<code>\\Z</code>）",
+    "description": "Unicodeモードの正規表現で、<code>\\A</code>は文字列の先頭、<code>\\z</code>は末尾にマッチします。<code>\\Z</code>は末尾のほか、文字列が改行で終わる場合はその直前にもマッチします。いずれも複数行モードの影響を受けません。"
   },
   "proposal-error-stack-accessor": {
-    "title": "エラーのスタックトレースの取得",
-    "description": "エラーのスタックトレースを取得できるように、<code>Error.prototype.stack</code>アクセサーを標準化します。"
+    "title": "<code>Error.prototype.stack</code>の標準化",
+    "description": "エラーのスタックトレースを示す<code>stack</code>プロパティの読み書きについて、共通のルールを定めます。スタックトレースの書式は各実装に委ねられます。"
   }
 }
