@@ -1,6 +1,7 @@
 {
   "title": "JavaScriptを定義する。",
   "navigation": {
+    "label": "メイン",
     "TC39": {
       "title": "TC39",
       "agenda": "議題",
@@ -29,6 +30,7 @@
     "open": "メニューを表示する"
   },
   "footer": {
+    "label": "サイト情報",
     "connect": "繋がる",
     "standards": "標準",
     "proposals": "プロポーザル一覧",

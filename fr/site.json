@@ -1,6 +1,7 @@
 {
   "title": "Spécifier le JavaScript.",
   "navigation": {
+    "label": "Principale",
     "TC39": {
       "title": "TC39",
       "agenda": "Ordres du jour",
@@ -29,6 +30,7 @@
     "open": "Ouvrir le menu"
   },
   "footer": {
+    "label": "Informations sur le site",
     "connect": "Connecter",
     "standards": "Standards",
     "proposals": "Propositions",

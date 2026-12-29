@@ -1,6 +1,7 @@
 {
   "title": "标准化 JavaScript",
   "navigation": {
+    "label": "主菜单",
     "TC39": {
       "title": "TC39",
       "agenda": "会议日程",
@@ -39,6 +40,7 @@
     "open": "打开菜单"
   },
   "footer": {
+    "label": "网站信息",
     "connect": "联系我们",
     "contribute": "贡献",
     "standards": "标准文件",

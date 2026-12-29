@@ -3,7 +3,7 @@
     <div class="footer-links">
       <div>
         <h3 id="connect-label">{{ site["footer"]["connect"] }}</h3>
-        <ul class="connect" aria-labelledby="connect-label">
+        <ul class="connect" role="list" aria-labelledby="connect-label">
           {% for link in community %}
           <li>
             <a
@@ -28,7 +28,7 @@
       </div>
       <div>
         <h3 id="standards-label">{{ site["footer"]["standards"] }}</h3>
-        <ul aria-labelledby="standards-label">
+        <ul role="list" aria-labelledby="standards-label">
           <li><a href="https://tc39.es/ecma262">ECMA-262, ECMAScript</a></li>
           <li><a href="https://tc39.es/ecma402">ECMA-402, Intl API</a></li>
           <li>
@@ -47,7 +47,7 @@
       </div>
       <div>
         <h3 id="proposals-label">{{ site["footer"]["proposals"] }}</h3>
-        <ul aria-labelledby="proposals-label">
+        <ul role="list" aria-labelledby="proposals-label">
           <li>
             <a
               href="https://github.com/tc39/proposals/blob/main/stage-0-proposals.md#stage-0-proposals"
@@ -90,7 +90,7 @@
         <h3 id="contribute-label">
           {{ site["navigation"]["contribute"]["title"] }}
         </h3>
-        <ul aria-labelledby="contribute-label">
+        <ul role="list" aria-labelledby="contribute-label">
           <li>
             <a href='{{ site["links"]["contribute-to-proposals"] }}'>
               {{ site["navigation"]["contribute"]["proposals"] }}
@@ -118,7 +118,7 @@
         {{ site["footer"]["feedback-prompt"] }}
       </span>
     </div>
-    <nav class="grid-end" aria-label="site info">
+    <nav class="grid-end" aria-label="{{ site.footer.label }}">
       <ul class="pipe-nav">
         <li>
           <a href="https://tc39.es/archives">
