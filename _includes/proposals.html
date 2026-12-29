@@ -86,12 +86,12 @@
           {% if proposal.authorsAndChampions %} {{
           proposals["authors-and-champions"] }}: {{ proposal.authorsAndChampions
           | join: ", " }} {% else %} {% if proposal.authors | size %} {% if
-          proposal.authors.size > 1 %} {{ proposals["authors"] }}: {% else %} {{
-          proposals["author"] }}: {% endif %} {{ proposal.authors | join: ", "
-          }} {% endif %} {% if proposal.champions | size %} | {% if
-          proposal.champions.size > 1 %} {{ proposals["champions"] }}: {% else
-          %} {{ proposals["champion"] }} {% endif %} {{ proposal.champions |
-          join: ", " }} {% endif %} {% endif %}
+          proposal.authors.size > 1 %} {{ proposals["authors"] }}{% else %} {{
+          proposals["author"] }}{% endif %}: {{ proposal.authors | join: ", " }}
+          {% endif %} {% if proposal.champions | size %} | {% if
+          proposal.champions.size > 1 %} {{ proposals["champions"] }}{% else %}
+          {{ proposals["champion"] }}{% endif %}: {{ proposal.champions | join:
+          ", " }} {% endif %} {% endif %}
         </div>
         {% if translation.description != blank %}
         <div class="featurelist__item__desc">{{ translation.description }}</div>
