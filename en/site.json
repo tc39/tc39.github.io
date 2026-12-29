@@ -1,6 +1,7 @@
 {
   "title": "Specifying JavaScript.",
   "navigation": {
+    "label": "Main",
     "TC39": {
       "title": "TC39",
       "agenda": "Meeting Agendas",
@@ -29,6 +30,7 @@
     "open": "Open Menu"
   },
   "footer": {
+    "label": "Site information",
     "connect": "Connect",
     "standards": "Standards",
     "proposals": "Proposals",

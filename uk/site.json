@@ -1,6 +1,7 @@
 {
   "title": "Специфікуючи JavaScript.",
   "navigation": {
+    "label": "Головне меню",
     "TC39": {
       "title": "TC39",
       "agenda": "Агенда зустрічей",
@@ -29,6 +30,7 @@
     "open": "Відкрити меню"
   },
   "footer": {
+    "label": "Інформація про сайт",
     "connect": "Контакти",
     "contribute": "Взяти участь",
     "standards": "Стандарти",

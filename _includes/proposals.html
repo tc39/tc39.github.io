@@ -1,9 +1,9 @@
-<article class="proposals-overview">
+<section class="proposals-overview">
   <h2 id="proposals" class="section-headline">
     {{ site["navigation"]["state-of-proposals"] }}
   </h2>
   <div class="featurelist">
-    <h3>{{ proposals["title"] }}</h3>
+    <h3 id="stage-3-title">{{ proposals["title"] }}</h3>
     <p class="featurelist__desc">{{ proposals["description"] }}</p>
     {% if lang != site.default_lang and proposals.community_translations !=
     blank %}
@@ -18,7 +18,7 @@
       {% assign with_tests = stages | find_exp: "item", "item.tests.size > 0" %}
       {% assign with_spec = stages | find: "has-specification", true %} {% if
       with_tests or with_spec %}
-      <ul class="featurelist__legend__tags">
+      <ul class="featurelist__legend__tags" role="list">
         {% if with_tests %}
         <li class="featurelist__item__tests">
           <span class="featurelist__item__tag">{{ proposals["tests"] }}</span>
@@ -36,71 +36,75 @@
       {% endif %}
     </details>
   </div>
-</article>
-
-{% for proposal in stages %} {% assign translation = stage3[proposal.id] %}
-<article class="featurelist__item">
-  <div class="featurelist__item__intro">
-    <header class="featurelist__item__header">
-      <h4 id="{{ proposal.id }}" class="featurelist__item__title">
-        <a href="{{ proposal.url }}">
-          {% if translation.title != blank %} {{ translation.title }} {% else %}
-          <span lang="en">{{ proposal.name }}</span>
+  <ul class="featurelist__items" role="list" aria-labelledby="stage-3-title">
+    {% for proposal in stages %} {% assign translation = stage3[proposal.id] %}
+    <li>
+      <article class="featurelist__item">
+        <header class="featurelist__item__header">
+          <h4 id="{{ proposal.id }}" class="featurelist__item__title">
+            <a href="{{ proposal.url }}">
+              {% if translation.title != blank %} {{ translation.title }} {%
+              else %}
+              <span lang="en">{{ proposal.name }}</span>
+              {% endif %}
+            </a>
+          </h4>
+          {% if proposal.tests.size > 0 or proposal['has-specification'] %}
+          <ul class="featurelist__item__tags" role="list">
+            {% for url in proposal.tests %}
+            <li class="featurelist__item__tests">
+              <a
+                class="featurelist__item__tag"
+                id="test-{{ proposal.id }}-{{ forloop.index }}"
+                href="{{ url }}"
+                aria-labelledby="test-{{ proposal.id }}-{{ forloop.index }} {{ proposal.id }}"
+                title='{{ proposals["tests-alt"] }}'
+              >
+                {{ proposals["tests"] }}{% if proposal.tests.size > 1 %} {{
+                forloop.index }}{% endif %}
+              </a>
+            </li>
+            {% endfor %} {% if proposal['has-specification'] %}
+            <li class="featurelist__item__spec">
+              <a
+                class="featurelist__item__tag"
+                id="spec-{{ proposal.id }}"
+                href="https://tc39.es/{{ proposal.id }}"
+                aria-labelledby="spec-{{ proposal.id }} {{ proposal.id }}"
+                title='{{ proposals["specification-alt"] }}'
+              >
+                {{ proposals["specification"] }}
+              </a>
+            </li>
+            {% endif %}
+          </ul>
           {% endif %}
-        </a>
-      </h4>
-      {% if proposal.tests.size > 0 or proposal['has-specification'] %}
-      <ul class="featurelist__item__tags">
-        {% for url in proposal.tests %}
-        <li class="featurelist__item__tests">
-          <a
-            class="featurelist__item__tag"
-            id="test-{{ proposal.id }}-{{ forloop.index }}"
-            href="{{ url }}"
-            aria-labelledby="test-{{ proposal.id }}-{{ forloop.index }} {{ proposal.id }}"
-            title='{{ proposals["tests-alt"] }}'
-          >
-            {{ proposals["tests"] }}{% if proposal.tests.size > 1 %} {{
-            forloop.index }}{% endif %}
-          </a>
-        </li>
-        {% endfor %} {% if proposal['has-specification'] %}
-        <li class="featurelist__item__spec">
-          <a
-            class="featurelist__item__tag"
-            id="spec-{{ proposal.id }}"
-            href="https://tc39.es/{{ proposal.id }}"
-            aria-labelledby="spec-{{ proposal.id }} {{ proposal.id }}"
-            title='{{ proposals["specification-alt"] }}'
-          >
-            {{ proposals["specification"] }}
-          </a>
-        </li>
+        </header>
+        <div class="featurelist__item__author">
+          {% if proposal.authorsAndChampions %} {{
+          proposals["authors-and-champions"] }}: {{ proposal.authorsAndChampions
+          | join: ", " }} {% else %} {% if proposal.authors | size %} {% if
+          proposal.authors.size > 1 %} {{ proposals["authors"] }}: {% else %} {{
+          proposals["author"] }}: {% endif %} {{ proposal.authors | join: ", "
+          }} {% endif %} {% if proposal.champions | size %} | {% if
+          proposal.champions.size > 1 %} {{ proposals["champions"] }}: {% else
+          %} {{ proposals["champion"] }} {% endif %} {{ proposal.champions |
+          join: ", " }} {% endif %} {% endif %}
+        </div>
+        {% if translation.description != blank %}
+        <div class="featurelist__item__desc">{{ translation.description }}</div>
+        {% elsif proposal.description != blank %}
+        <div class="featurelist__item__desc" lang="en">
+          {{ proposal.description }}
+        </div>
         {% endif %}
-      </ul>
-      {% endif %}
-    </header>
-    <div class="featurelist__item__author">
-      {% if proposal.authorsAndChampions %} {{
-      proposals["authors-and-champions"] }}: {{ proposal.authorsAndChampions |
-      join: ", " }} {% else %} {% if proposal.authors | size %} {% if
-      proposal.authors.size > 1 %} {{ proposals["authors"] }}: {% else %} {{
-      proposals["author"] }}: {% endif %} {{ proposal.authors | join: ", " }} {%
-      endif %} {% if proposal.champions | size %} | {% if
-      proposal.champions.size > 1 %} {{ proposals["champions"] }}: {% else %} {{
-      proposals["champion"] }} {% endif %} {{ proposal.champions | join: ", " }}
-      {% endif %} {% endif %}
-    </div>
-    {% if translation.description != blank %}
-    <div class="featurelist__item__desc">{{ translation.description }}</div>
-    {% elsif proposal.description != blank %}
-    <div class="featurelist__item__desc" lang="en">
-      {{ proposal.description }}
-    </div>
-    {% endif %}
+      </article>
+    </li>
+    {% endfor %}
+  </ul>
+  <div class="featurelist__more">
+    <a href="https://github.com/tc39/proposals">
+      {{ proposals["see-more"] }}
+    </a>
   </div>
-</article>
-{% endfor %}
-<section class="featurelist__more">
-  <a href="https://github.com/tc39/proposals"> {{ proposals["see-more"] }} </a>
 </section>

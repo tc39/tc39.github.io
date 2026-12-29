@@ -1,6 +1,7 @@
 {
   "title": "JavaScript entwerfen.",
   "navigation": {
+    "label": "Hauptmenü",
     "TC39": {
       "title": "TC39",
       "agenda": "Tagesordnung",
@@ -29,6 +30,7 @@
     "open": "Menü öffnen"
   },
   "footer": {
+    "label": "Informationen zur Website",
     "connect": "Vernetzen",
     "contribute": "Mitmachen",
     "standards": "Standards",

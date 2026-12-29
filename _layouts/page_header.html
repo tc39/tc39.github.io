@@ -7,5 +7,7 @@
     </div>
     <h1 class="page-title">{{ site["title"] }}</h1>
   </div>
-  <nav class="page-menu">{% include './_layouts/menu.html' %}</nav>
+  <nav class="page-menu" aria-label="{{ site.navigation.label }}">
+    {% include './_layouts/menu.html' %}
+  </nav>
 </header>
